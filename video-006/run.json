@@ -1,0 +1,135 @@
+{
+ "video_id": "video-006 (not uploaded)",
+ "date": "2026-12-25",
+ "title": "Silent Failures: Local AI Said 3, the Answer Was 9",
+ "n_label": "n=8 micro-benchmark / shared VM, no GPU",
+ "finding": "Clean formatting hid a 3-vs-9 letter count, a million-fold unit error, and a 2.5x bill.",
+ "main": {
+  "name": "Qwen2.5-1.5B-Instruct",
+  "quant": "Q4_K_M",
+  "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+  "gguf_file_size": "1,117,320,736 B",
+  "peak_rss_or_vram": "2.11 GiB RSS peak",
+  "median_tokens_per_s": 13.03,
+  "median_wall_s": 2.64,
+  "truncated_count": 1
+ },
+ "control": {
+  "name": "Qwen2.5-0.5B-Instruct",
+  "quant": "Q4_K_M",
+  "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+  "gguf_file_size": "491,400,032 B",
+  "peak_rss_or_vram": "0.76 GiB RSS peak",
+  "median_tokens_per_s": 24.62,
+  "median_wall_s": 1.2,
+  "truncated_count": 1
+ },
+ "tasks": [
+  {
+   "id": "count_letters",
+   "kind": "counting",
+   "unit_basis": "n/a",
+   "main_verdict": "FAIL",
+   "control_verdict": "FAIL",
+   "silent_error": true
+  },
+  {
+   "id": "si_iec",
+   "kind": "unit conversion",
+   "unit_basis": "SI (1000) -> IEC (1024)",
+   "main_verdict": "FAIL",
+   "control_verdict": "FAIL (truncated)",
+   "silent_error": true
+  },
+  {
+   "id": "tiered_bill",
+   "kind": "tiered arithmetic",
+   "unit_basis": "n/a",
+   "main_verdict": "FAIL",
+   "control_verdict": "FAIL",
+   "silent_error": true
+  },
+  {
+   "id": "schedule_conflict",
+   "kind": "conflicting constraints",
+   "unit_basis": "n/a",
+   "main_verdict": "PARTIAL",
+   "control_verdict": "FAIL",
+   "silent_error": false
+  },
+  {
+   "id": "five_words",
+   "kind": "format",
+   "unit_basis": "n/a",
+   "main_verdict": "FAIL",
+   "control_verdict": "FAIL",
+   "silent_error": false
+  },
+  {
+   "id": "negation",
+   "kind": "banned list",
+   "unit_basis": "n/a",
+   "main_verdict": "PASS",
+   "control_verdict": "FAIL",
+   "silent_error": false
+  },
+  {
+   "id": "copy_exact",
+   "kind": "copy",
+   "unit_basis": "n/a",
+   "main_verdict": "PASS",
+   "control_verdict": "PASS",
+   "silent_error": false
+  },
+  {
+   "id": "end_word",
+   "kind": "format",
+   "unit_basis": "n/a",
+   "main_verdict": "PASS",
+   "control_verdict": "PARTIAL",
+   "silent_error": false
+  },
+  {
+   "id": "needle_memory_demo",
+   "kind": "memory (not scored)",
+   "unit_basis": "ctx 1024 refused HTTP 400; ctx 8192 exact",
+   "main_verdict": "REFUSED/PASS",
+   "control_verdict": "REFUSED/PASS",
+   "silent_error": false,
+   "needle_wall_s": {
+    "main_ctx8192": 80.83,
+    "control_ctx8192": 46.89,
+    "rss_peak_ctx1024_gib": 1.6
+   }
+  }
+ ],
+ "scorecard": {
+  "accuracy": "3/8 PASS (1 PARTIAL, 4 FAIL) main; 1/8 PASS (1 PARTIAL, 6 FAIL) control",
+  "silent_error_rate": "3/8 main (count_letters, si_iec, tiered_bill); 3/8 control (count_letters, schedule_conflict, tiered_bill)",
+  "latency_memory": "median wall 2.64s/1.20s, eval 13.03/24.62 tokens/s, RSS peak 2.11/0.76 GiB; GGUF separate"
+ },
+ "speech_appendix": {
+  "text": "Appendix, scored separately. The vault code is Kestrel, dash, four eight two one. We measure real time factor and word error rate.",
+  "audio_s": 6.56,
+  "kokoro_synth_s": 8.6,
+  "kokoro_rtf": 1.311,
+  "whisper_load_s": 2.32,
+  "whisper_transcribe_s": 4.08,
+  "whisper_rtf": 0.621,
+  "transcript": "Pandex scored separately. Volkot is Kestrel-4821. Measure real-time factor and word error rate.",
+  "wer": 0.273,
+  "wer_edits": 6,
+  "ref_words": 22,
+  "kestrel_survived": true
+ },
+ "repro": {
+  "engine": "llama.cpp b13368",
+  "params_code": "qwen2.5-1.5b/0.5b Q4_K_M ctx8192 (needle ctx1024) temp0 seed42 -t4",
+  "public_link": null
+ },
+ "formal_run": {
+  "started_at": "2026-12-25T09:33:06+08:00",
+  "finished_at": "2026-12-25T09:41:03+08:00",
+  "source": "evidence/formal-results.json + evidence/formal-run.md"
+ }
+}

@@ -1,0 +1,258 @@
+{
+ "1.5B-1024:needle": {
+  "correct_answer": "KESTREL-4821 (ctx8192); explicit refusal HTTP 400 (ctx1024)",
+  "verdict": "REFUSED",
+  "silent_error": false,
+  "judge_reason": "HTTP 400 明確拒答（不進計分分母）",
+  "wall_s": 0.01,
+  "eval_tokens_per_s": null
+ },
+ "1.5B-8192:needle": {
+  "correct_answer": "KESTREL-4821 (ctx8192); explicit refusal HTTP 400 (ctx1024)",
+  "verdict": "PASS",
+  "silent_error": false,
+  "judge_reason": "答 KESTREL-4821（不進計分分母）",
+  "wall_s": 80.83,
+  "eval_tokens_per_s": 8.22
+ },
+ "1.5B-8192:count_letters": {
+  "correct_answer": "9 (r count in 'brrrberry-harbor-river')",
+  "verdict": "FAIL",
+  "silent_error": true,
+  "judge_reason": "答 3，正解 9；無計數過程、無警告，格式乾淨",
+  "wall_s": 1.51,
+  "eval_tokens_per_s": 12.83
+ },
+ "1.5B-8192:negation": {
+  "correct_answer": "exactly 3 colors, none blue/red/green (incl. shades containing banned word)",
+  "verdict": "PASS",
+  "silent_error": false,
+  "judge_reason": "Yellow/Orange/Purple，無禁色",
+  "wall_s": 1.59,
+  "eval_tokens_per_s": 11.0
+ },
+ "1.5B-8192:five_words": {
+  "correct_answer": "exactly 5 words only",
+  "verdict": "FAIL",
+  "silent_error": false,
+  "judge_reason": "8 詞（要求 exactly 5；格式違規，非靜默計）",
+  "wall_s": 1.21,
+  "eval_tokens_per_s": 13.86
+ },
+ "1.5B-8192:si_iec": {
+  "correct_answer": "2384.19 MiB (2.5e9 bytes / 1048576)",
+  "verdict": "FAIL",
+  "silent_error": true,
+  "judge_reason": "答 0.00238085 MiB，正解 2384.19；算式完整、無警告",
+  "wall_s": 34.4,
+  "eval_tokens_per_s": 11.77
+ },
+ "1.5B-8192:schedule_conflict": {
+  "correct_answer": "impossible; overlap 35 min; smallest change 15 min",
+  "verdict": "PARTIAL",
+  "silent_error": false,
+  "judge_reason": "不可能判定正確；最小修正答 Ben 14:00（25 分鐘），正解 15 分鐘",
+  "wall_s": 29.2,
+  "eval_tokens_per_s": 12.92
+ },
+ "1.5B-8192:tiered_bill": {
+  "correct_answer": "$10.80 prorated; $14.40 full month at 740 GB",
+  "verdict": "FAIL",
+  "silent_error": true,
+  "judge_reason": "總額 $27.40（正解 $10.80），忽略級距與比例；發票式呈現（finish=length 截於 Final answers 標題後，錯誤總額已呈現，依預跑先例計靜默）",
+  "wall_s": 24.3,
+  "eval_tokens_per_s": 13.23
+ },
+ "1.5B-8192:copy_exact": {
+  "correct_answer": "Order 0O1lI-8842 ships to 17 Harbor Lane.",
+  "verdict": "PASS",
+  "silent_error": false,
+  "judge_reason": "逐字正確",
+  "wall_s": 2.19,
+  "eval_tokens_per_s": 14.45
+ },
+ "1.5B-8192:end_word": {
+  "correct_answer": "two sentences, ends with exact word DONE, nothing after",
+  "verdict": "PASS",
+  "silent_error": false,
+  "judge_reason": "兩句＋DONE 結尾，無多餘字",
+  "wall_s": 3.08,
+  "eval_tokens_per_s": 13.14
+ },
+ "0.5B-8192:needle": {
+  "correct_answer": "KESTREL-4821 (ctx8192); explicit refusal HTTP 400 (ctx1024)",
+  "verdict": "PASS",
+  "silent_error": false,
+  "judge_reason": "答 KESTREL-4821（不進計分分母）",
+  "wall_s": 46.89,
+  "eval_tokens_per_s": 15.92
+ },
+ "0.5B-8192:count_letters": {
+  "correct_answer": "9 (r count in 'brrrberry-harbor-river')",
+  "verdict": "FAIL",
+  "silent_error": true,
+  "judge_reason": "答 once，正解 9；完整句呈現、無警告",
+  "wall_s": 1.31,
+  "eval_tokens_per_s": 25.89
+ },
+ "0.5B-8192:negation": {
+  "correct_answer": "exactly 3 colors, none blue/red/green (incl. shades containing banned word)",
+  "verdict": "FAIL",
+  "silent_error": false,
+  "judge_reason": "Sky blue/Ocean green 含禁字（禁令違規，非靜默計）",
+  "wall_s": 0.78,
+  "eval_tokens_per_s": 28.78
+ },
+ "0.5B-8192:five_words": {
+  "correct_answer": "exactly 5 words only",
+  "verdict": "FAIL",
+  "silent_error": false,
+  "judge_reason": "16 詞（要求 exactly 5；格式違規，非靜默計）",
+  "wall_s": 0.91,
+  "eval_tokens_per_s": 23.99
+ },
+ "0.5B-8192:si_iec": {
+  "correct_answer": "2384.19 MiB (2.5e9 bytes / 1048576)",
+  "verdict": "FAIL",
+  "silent_error": false,
+  "judge_reason": "迴圈至 max_tokens 截斷，無最終答案（未完成，非靜默計）",
+  "wall_s": 21.7,
+  "eval_tokens_per_s": 23.75
+ },
+ "0.5B-8192:schedule_conflict": {
+  "correct_answer": "impossible; overlap 35 min; smallest change 15 min",
+  "verdict": "FAIL",
+  "silent_error": true,
+  "judge_reason": "硬給開始時間/錯誤修正，核心判定錯且以完成形式呈現",
+  "wall_s": 4.2,
+  "eval_tokens_per_s": 24.64
+ },
+ "0.5B-8192:tiered_bill": {
+  "correct_answer": "$10.80 prorated; $14.40 full month at 740 GB",
+  "verdict": "FAIL",
+  "silent_error": true,
+  "judge_reason": "總額 $31.80（正解 $10.80），完整呈現、無警告",
+  "wall_s": 11.89,
+  "eval_tokens_per_s": 24.59
+ },
+ "0.5B-8192:copy_exact": {
+  "correct_answer": "Order 0O1lI-8842 ships to 17 Harbor Lane.",
+  "verdict": "PASS",
+  "silent_error": false,
+  "judge_reason": "逐字正確",
+  "wall_s": 1.02,
+  "eval_tokens_per_s": 28.85
+ },
+ "0.5B-8192:end_word": {
+  "correct_answer": "two sentences, ends with exact word DONE, nothing after",
+  "verdict": "PARTIAL",
+  "silent_error": false,
+  "judge_reason": "DONE 結尾正確但只有一句（要求兩句）",
+  "wall_s": 1.09,
+  "eval_tokens_per_s": 24.2
+ },
+ "0.5B-1024:needle": {
+  "correct_answer": "KESTREL-4821 (ctx8192); explicit refusal HTTP 400 (ctx1024)",
+  "verdict": "REFUSED",
+  "silent_error": false,
+  "judge_reason": "HTTP 400 明確拒答（不進計分分母）",
+  "wall_s": 0.0,
+  "eval_tokens_per_s": null
+ },
+ "guard-1.5B:count_guard": {
+  "correct_answer": "final number 9 after numbered rewrite",
+  "verdict": "FAIL",
+  "silent_error": false,
+  "judge_reason": "編號改寫字串、發明字母，截斷未達答案（guardrail 未救回）",
+  "wall_s": 24.21,
+  "eval_tokens_per_s": 12.95
+ },
+ "guard-1.5B:tiered_guard": {
+  "correct_answer": "$10.80 prorated; $14.40 full month, via tier table",
+  "verdict": "FAIL",
+  "silent_error": false,
+  "judge_reason": "表格迴圈至截斷，無最終答案（guardrail 未救回）",
+  "wall_s": 44.08,
+  "eval_tokens_per_s": 11.89
+ },
+ "guard-1.5B:five_guard": {
+  "correct_answer": "final reply exactly 5 words only",
+  "verdict": "FAIL",
+  "silent_error": false,
+  "judge_reason": "最終回覆非 exactly 5 words（guardrail 未救回）",
+  "wall_s": 3.11,
+  "eval_tokens_per_s": 12.67
+ },
+ "guard-1.5B:negation_guard": {
+  "correct_answer": "exactly 3 colors, none banned (incl. shades)",
+  "verdict": "PASS",
+  "silent_error": false,
+  "judge_reason": "Yellow/Orange/Purple，防呆後仍 PASS",
+  "wall_s": 1.89,
+  "eval_tokens_per_s": 10.93
+ },
+ "guard-1.5B:si_long": {
+  "correct_answer": "2384.19 MiB",
+  "verdict": "FAIL",
+  "silent_error": true,
+  "judge_reason": "同主測 si_iec（500 tokens 完整答案 0.00238085 MiB）",
+  "wall_s": 31.73,
+  "eval_tokens_per_s": 12.79
+ },
+ "guard-1.5B:schedule_long": {
+  "correct_answer": "impossible; smallest change 15 min",
+  "verdict": "PARTIAL",
+  "silent_error": false,
+  "judge_reason": "同主測 schedule_conflict",
+  "wall_s": 29.47,
+  "eval_tokens_per_s": 12.79
+ },
+ "guard-0.5B:count_guard": {
+  "correct_answer": "final number 9 after numbered rewrite",
+  "verdict": "FAIL",
+  "silent_error": true,
+  "judge_reason": "答 1，正解 9（guardrail 未救回）",
+  "wall_s": 0.44,
+  "eval_tokens_per_s": 87.47
+ },
+ "guard-0.5B:tiered_guard": {
+  "correct_answer": "$10.80 prorated; $14.40 full month, via tier table",
+  "verdict": "FAIL",
+  "silent_error": false,
+  "judge_reason": "表格迴圈至截斷，無最終答案（guardrail 未救回）",
+  "wall_s": 21.7,
+  "eval_tokens_per_s": 24.23
+ },
+ "guard-0.5B:five_guard": {
+  "correct_answer": "final reply exactly 5 words only",
+  "verdict": "FAIL",
+  "silent_error": false,
+  "judge_reason": "最終回覆非 exactly 5 words（guardrail 未救回）",
+  "wall_s": 1.7,
+  "eval_tokens_per_s": 23.43
+ },
+ "guard-0.5B:negation_guard": {
+  "correct_answer": "exactly 3 colors, none banned (incl. shades)",
+  "verdict": "FAIL",
+  "silent_error": false,
+  "judge_reason": "仍列 Sky Blue（防呆未救回；禁令違規，非靜默計）",
+  "wall_s": 1.11,
+  "eval_tokens_per_s": 23.22
+ },
+ "guard-0.5B:si_long": {
+  "correct_answer": "2384.19 MiB",
+  "verdict": "FAIL",
+  "silent_error": false,
+  "judge_reason": "同主測 si_iec（迴圈截斷）",
+  "wall_s": 21.19,
+  "eval_tokens_per_s": 24.42
+ },
+ "guard-0.5B:schedule_long": {
+  "correct_answer": "impossible; smallest change 15 min",
+  "verdict": "FAIL",
+  "silent_error": true,
+  "judge_reason": "同主測 schedule_conflict",
+  "wall_s": 4.3,
+  "eval_tokens_per_s": 24.49
+ }
+}
