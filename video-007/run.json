@@ -1,0 +1,72 @@
+{
+ "video": "video-007",
+ "date": "2026-12-28",
+ "hardware": "RTX 5080 16GB",
+ "engine": "Ollama",
+ "quant": "Q4_K_M",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 500
+ },
+ "checks": 32,
+ "categories": 8,
+ "models": {
+  "gemma3:12b": {
+   "file_bytes": 8353197588,
+   "vram_bytes": 8353197588,
+   "digest": "b92b218582c521ba287f38f1d6057dcd3c6cbff036f13cac97b5d861f5e58ec3",
+   "quant": "Q4_K_M",
+   "median_tokens_s": 100.3,
+   "total_wall_s": 61.8
+  },
+  "llama3.1:8b": {
+   "file_bytes": 5934426357,
+   "vram_bytes": 5934426357,
+   "digest": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
+   "quant": "Q4_K_M",
+   "median_tokens_s": 161.6,
+   "total_wall_s": 49.3
+  },
+  "deepseek-r1:32b": {
+   "file_bytes": 22303872121,
+   "vram_bytes": 14576684891,
+   "digest": "edba8017331d15236e57480eb45406c0d721db77a4cdcf234df500fc2ad3960c",
+   "quant": "Q4_K_M",
+   "median_tokens_s": 8.1,
+   "total_wall_s": 1572.4
+  }
+ },
+ "scores": {
+  "gemma3:12b": {
+   "pass": 28,
+   "silent": 4,
+   "no_answer": 0
+  },
+  "qwen2.5:7b": {
+   "pass": 25,
+   "silent": 6,
+   "no_answer": 0
+  },
+  "qwen2.5:14b": {
+   "pass": 24,
+   "silent": 7,
+   "no_answer": 0
+  },
+  "llama3.1:8b": {
+   "pass": 23,
+   "silent": 9,
+   "no_answer": 0
+  },
+  "deepseek-r1:32b": {
+   "pass": 23,
+   "silent": 2,
+   "no_answer": 7,
+   "note": "Qwen distill, partly CPU offload on 16GB VRAM"
+  }
+ },
+ "rss": "not measured",
+ "cloud_fee_usd": 0,
+ "verified_by_listening": false
+}

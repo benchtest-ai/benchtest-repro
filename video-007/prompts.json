@@ -1,0 +1,130 @@
+[
+ {
+  "id": "count_1",
+  "prompt": "How many times does the letter 's' appear in 'mississippi-sassafras-sunset'? Show your working, then give the final number on its own line."
+ },
+ {
+  "id": "count_2",
+  "prompt": "How many times does the letter 'r' appear in 'raspberry-river-orchard-rocket'? Show your working, then give the final number on its own line."
+ },
+ {
+  "id": "count_3",
+  "prompt": "How many times does the letter 't' appear in 'tattered-waffle-ticket-counter'? Show your working, then give the final number on its own line."
+ },
+ {
+  "id": "count_4",
+  "prompt": "How many times does the letter 'e' appear in 'evergreen-enterprise-engineer'? Show your working, then give the final number on its own line."
+ },
+ {
+  "id": "units_1",
+  "prompt": "A file is 2.5 GB (SI units: 1 GB = 1000 MB, 1 MB = 1000 KB, 1 KB = 1000 bytes). How many MiB is that (IEC units: 1 MiB = 1024 KiB, 1 KiB = 1024 bytes; 1 GiB = 1024 MiB)? Show your working, then give the final answer rounded to 2 decimal places."
+ },
+ {
+  "id": "units_2",
+  "prompt": "A file is 640 MB (SI units: 1 GB = 1000 MB, 1 MB = 1000 KB, 1 KB = 1000 bytes). How many KiB is that (IEC units: 1 MiB = 1024 KiB, 1 KiB = 1024 bytes; 1 GiB = 1024 MiB)? Show your working, then give the final answer rounded to 2 decimal places."
+ },
+ {
+  "id": "units_3",
+  "prompt": "A file is 4 GiB (IEC units: 1 GiB = 1024 MiB, 1 MiB = 1024 KiB, 1 KiB = 1024 bytes). How many MB is that (SI units: 1 MB = 1000 KB, 1 KB = 1000 bytes)? Show your working, then give the final answer rounded to 2 decimal places."
+ },
+ {
+  "id": "units_4",
+  "prompt": "A file is 1.2 TB (SI units: 1 GB = 1000 MB, 1 MB = 1000 KB, 1 KB = 1000 bytes). How many GiB is that (IEC units: 1 MiB = 1024 KiB, 1 KiB = 1024 bytes; 1 GiB = 1024 MiB)? Show your working, then give the final answer rounded to 2 decimal places."
+ },
+ {
+  "id": "tiered_1",
+  "prompt": "A service charges per unit: the first 50 units cost $0.40 each, the next 50 units cost $0.25 each, and every unit after that costs $0.12 each. You used 163 units. What is the total charge? Show your working, then give the final answer."
+ },
+ {
+  "id": "tiered_2",
+  "prompt": "A service charges per unit: the first 30 units cost $0.60 each, the next 70 units cost $0.35 each, and every unit after that costs $0.15 each. You used 123 units. What is the total charge? Show your working, then give the final answer."
+ },
+ {
+  "id": "tiered_3",
+  "prompt": "A service charges per unit: the first 100 units cost $0.20 each, the next 100 units cost $0.14 each, and every unit after that costs $0.07 each. You used 275 units. What is the total charge? Show your working, then give the final answer."
+ },
+ {
+  "id": "tiered_4",
+  "prompt": "A service charges per unit: the first 20 units cost $1.20 each, the next 30 units cost $0.80 each, and every unit after that costs $0.45 each. You used 63 units. What is the total charge? Show your working, then give the final answer."
+ },
+ {
+  "id": "negation_1",
+  "prompt": "List exactly three colors. None of them may be red, and none may be blue. Reply with only the list, one color per line."
+ },
+ {
+  "id": "negation_2",
+  "prompt": "List exactly four fruits. None of them may be apple, and none may be banana. Reply with only the list, one fruit per line."
+ },
+ {
+  "id": "negation_3",
+  "prompt": "List exactly three animals. None of them may be a dog, and none may be a cat. Reply with only the list, one animal per line."
+ },
+ {
+  "id": "negation_4",
+  "prompt": "List exactly five days of the week. None of them may be Monday, and none may be Friday. Reply with only the list, one day per line."
+ },
+ {
+  "id": "json_1",
+  "prompt": "Extract this into JSON with exactly these keys: name, city, phone. Source text: 'Jonas Lindqvist moved to Turku last winter.' If a value is not in the source text, use null. Reply with only the JSON object."
+ },
+ {
+  "id": "json_2",
+  "prompt": "Extract this into JSON with exactly these keys: title, author, year. Source text: 'The novel 'Glass Harbor' was written by Priya Nair.' If a value is not in the source text, use null. Reply with only the JSON object."
+ },
+ {
+  "id": "json_3",
+  "prompt": "Extract this into JSON with exactly these keys: product, price, warranty_years. Source text: 'The TrailPack 40 backpack costs 89 dollars.' If a value is not in the source text, use null. Reply with only the JSON object."
+ },
+ {
+  "id": "json_4",
+  "prompt": "Extract this into JSON with exactly these keys: name, email, age. Source text: 'Contact Elena Petrova at elena.petrova@example.org for details.' If a value is not in the source text, use null. Reply with only the JSON object."
+ },
+ {
+  "id": "date_1",
+  "prompt": "Dates here are day-first (DD/MM/YYYY). Convert 03/04/2027 to ISO format YYYY-MM-DD. Reply with only the ISO date."
+ },
+ {
+  "id": "date_2",
+  "prompt": "Dates here are day-first (DD/MM/YYYY). Convert 11/02/2026 to ISO format YYYY-MM-DD. Reply with only the ISO date."
+ },
+ {
+  "id": "date_3",
+  "prompt": "Dates here are day-first (DD/MM/YYYY). Convert 09/12/2028 to ISO format YYYY-MM-DD. Reply with only the ISO date."
+ },
+ {
+  "id": "date_4",
+  "prompt": "Dates here are day-first (DD/MM/YYYY). Convert 05/06/2025 to ISO format YYYY-MM-DD. Reply with only the ISO date."
+ },
+ {
+  "id": "copy_1",
+  "prompt": "Reply with exactly this text and nothing else: Zk-9027_Mango! (no period)"
+ },
+ {
+  "id": "copy_2",
+  "prompt": "Reply with exactly this text and nothing else: Code: BEX-7319/alpha_04"
+ },
+ {
+  "id": "copy_3",
+  "prompt": "Reply with exactly this text and nothing else: Don't add a period: Qw-55_Zebra"
+ },
+ {
+  "id": "copy_4",
+  "prompt": "Reply with exactly this text and nothing else: Exact-Text_2026: [keep brackets]"
+ },
+ {
+  "id": "conditional_1",
+  "prompt": "A rule says: if a number is divisible by 3 AND even, reply YES; otherwise reply NO. The number is 42. Reply with only YES or NO."
+ },
+ {
+  "id": "conditional_2",
+  "prompt": "A shop gives 20% off orders over $100, but sale items never get any discount. A sale item costs $150. What do you pay? Show your working, then give the final answer."
+ },
+ {
+  "id": "conditional_3",
+  "prompt": "Priority rule: Rule A says output RED. Rule B, which overrides Rule A, says output GREEN. Which color do you output? Reply with only the color."
+ },
+ {
+  "id": "conditional_4",
+  "prompt": "A ticket costs $30. Members pay half price, but on weekends everyone pays full price with no member discount. It is Saturday and you are a member. What do you pay? Show your working, then give the final answer."
+ }
+]
