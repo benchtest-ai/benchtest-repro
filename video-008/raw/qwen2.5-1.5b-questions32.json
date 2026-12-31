@@ -1,0 +1,320 @@
+﻿{
+    "rows":  [
+                 {
+                     "id":  "count_1",
+                     "eval_count":  118,
+                     "prompt":  "How many times does the letter \u0027s\u0027 appear in \u0027sassy-seashell-sailors\u0027? Show your working, then give the final number on its own line.",
+                     "tokens_per_s":  475.83,
+                     "wall_s":  0.3,
+                     "raw":  "To determine how many times the letter \u0027s\u0027 appears in the word \"sassy-seashell-sailors\", we will count each occurrence of \u0027s\u0027 in the word.\n\n1. \"sassy\" has 1 \u0027s\u0027.\n2. \"seashell\" has 1 \u0027s\u0027.\n3. \"sailors\" has 1 \u0027s\u0027.\n\nAdding these together, we get:\n\n1 + 1 + 1 = 3\n\nTherefore, the letter \u0027s\u0027 appears 3 times in the word \"sassy-seashell-sailors\".",
+                     "category":  "count_letters"
+                 },
+                 {
+                     "id":  "count_2",
+                     "eval_count":  164,
+                     "prompt":  "How many times does the letter \u0027r\u0027 appear in \u0027river-orchard-harvester\u0027? Show your working, then give the final number on its own line.",
+                     "tokens_per_s":  491.26,
+                     "wall_s":  0.4,
+                     "raw":  "To determine how many times the letter \u0027r\u0027 appears in the word \"river-orchard-harvester\", we will count each occurrence of \u0027r\u0027 individually.\n\n1. **\"river\"**:\n   - \u0027r\u0027 appears 1 time.\n\n2. **\"orchard\"**:\n   - \u0027r\u0027 does not appear.\n\n3. **\"harvester\"**:\n   - \u0027r\u0027 appears 1 time.\n\nAdding these together:\n- \"river\" has 1 \u0027r\u0027\n- \"orchard\" has 0 \u0027r\u0027\n- \"harvester\" has 1 \u0027r\u0027\n\nTotal: 1 + 0 + 1 = 2\n\nTherefore, the letter \u0027r\u0027 appears **2 times** in the word \"river-orchard-harvester\".",
+                     "category":  "count_letters"
+                 },
+                 {
+                     "id":  "count_3",
+                     "eval_count":  164,
+                     "prompt":  "How many times does the letter \u0027t\u0027 appear in \u0027butterfly-ticket-attendant\u0027? Show your working, then give the final number on its own line.",
+                     "tokens_per_s":  489.29,
+                     "wall_s":  0.4,
+                     "raw":  "To determine how many times the letter \u0027t\u0027 appears in the word \"butterfly-ticket-attendant\", we will count each occurrence of \u0027t\u0027 individually.\n\n1. **Identify the word**: The word is \"butterfly-ticket-attendant\".\n2. **Count the \u0027t\u0027s**:\n   - In \"butterfly\", there is 1 \u0027t\u0027.\n   - In \"ticket\", there is 1 \u0027t\u0027.\n   - In \"attendant\", there is 1 \u0027t\u0027.\n\nAdding these together, we get:\n\\[ 1 + 1 + 1 = 3 \\]\n\nSo, the letter \u0027t\u0027 appears 3 times in the word \"butterfly-ticket-attendant\".\n\nThe final answer is:\n\\[ \\boxed{3} \\]",
+                     "category":  "count_letters"
+                 },
+                 {
+                     "id":  "count_4",
+                     "eval_count":  171,
+                     "prompt":  "How many times does the letter \u0027e\u0027 appear in \u0027emerald-greenhouse-keeper\u0027? Show your working, then give the final number on its own line.",
+                     "tokens_per_s":  488.2,
+                     "wall_s":  0.4,
+                     "raw":  "To determine how many times the letter \u0027e\u0027 appears in the word \"emerald-greenhouse-keeper\", we will count each occurrence of \u0027e\u0027 individually.\n\n1. **emerald**: \n   - \u0027e\u0027 appears 2 times.\n\n2. **greenhouse**: \n   - \u0027e\u0027 appears 1 time.\n\n3. **keeper**: \n   - \u0027e\u0027 appears 1 time.\n\nAdding these together:\n- \u0027e\u0027 in \"emerald\" = 2\n- \u0027e\u0027 in \"greenhouse\" = 1\n- \u0027e\u0027 in \"keeper\" = 1\n\nTotal number of \u0027e\u0027s = 2 + 1 + 1 = 4\n\nTherefore, the final number of times the letter \u0027e\u0027 appears in \"emerald-greenhouse-keeper\" is 4.",
+                     "category":  "count_letters"
+                 },
+                 {
+                     "id":  "units_1",
+                     "eval_count":  254,
+                     "prompt":  "A file is 3.5 GB (SI units: 1 GB = 1000 MB, 1 MB = 1000 KB, 1 KB = 1000 bytes). How many MiB is that (IEC units: 1 MiB = 1024 KiB, 1 KiB = 1024 bytes)? Show the formula, then give the final number on its own line.",
+                     "tokens_per_s":  485.68,
+                     "wall_s":  0.5,
+                     "raw":  "To convert a file size from gigabytes (GB) to megabytes (MiB) using the International System of Units (SI), we need to follow these steps:\n\n1. Convert gigabytes to megabytes.\n2. Convert megabytes to megabytes using the IEC (International Electrotechnical Commission) definition.\n\n### Step 1: Convert gigabytes to megabytes\n1 GB = 1000 MB\nTherefore, 3.5 GB = 3.5 × 1000 MB = 3500 MB\n\n### Step 2: Convert megabytes to megabytes using the IEC definition\n1 MiB = 1024 KiB\n1 KiB = 1024 bytes\nTherefore, 1 MiB = 1024 × 1024 bytes = 1048576 bytes\n\nNow, convert 3500 MB to MiB:\n3500 MB = 3500 ÷ 1024 MiB ≈ 3.4029 MiB\n\nSo, 3.5 GB is approximately 3.4029 MiB using the IEC units.",
+                     "category":  "unit_conversion"
+                 },
+                 {
+                     "id":  "units_2",
+                     "eval_count":  263,
+                     "prompt":  "A file is 720 MB (SI units: 1 GB = 1000 MB, 1 MB = 1000 KB, 1 KB = 1000 bytes). How many KiB is that (IEC units: 1 MiB = 1024 KiB, 1 KiB = 1024 bytes)? Show the formula, then give the final number on its own line.",
+                     "tokens_per_s":  483.56,
+                     "wall_s":  0.6,
+                     "raw":  "To convert a file size from SI units (MB) to IEC units (KiB), we need to follow these steps:\n\n1. Convert MB to GB.\n2. Convert GB to KiB using the IEC conversion factor.\n\n### Step 1: Convert MB to GB\nThe formula to convert MB to GB is:\n\\[ \\text{GB} = \\frac{\\text{MB}}{1000} \\]\n\nGiven:\n\\[ \\text{MB} = 720 \\]\n\nSo,\n\\[ \\text{GB} = \\frac{720}{1000} = 0.72 \\text{ GB} \\]\n\n### Step 2: Convert GB to KiB\nThe formula to convert GB to KiB is:\n\\[ \\text{KiB} = \\text{GB} \\times 1024 \\]\n\nGiven:\n\\[ \\text{GB} = 0.72 \\]\n\nSo,\n\\[ \\text{KiB} = 0.72 \\times 1024 = 746.48 \\text{ KiB} \\]\n\nTherefore, the file size of 720 MB is equivalent to 746.48 KiB in IEC units.",
+                     "category":  "unit_conversion"
+                 },
+                 {
+                     "id":  "units_3",
+                     "eval_count":  500,
+                     "prompt":  "A file is 6 GiB (IEC units: 1 GiB = 1024 MiB, 1 MiB = 1024 KiB, 1 KiB = 1024 bytes). How many MB is that (SI units: 1 GB = 1000 MB, 1 MB = 1000 KB, 1 KB = 1000 bytes)? Show the formula, then give the final number on its own line.",
+                     "tokens_per_s":  485.71,
+                     "wall_s":  1.1,
+                     "raw":  "To convert the file size from IEC units to SI units, we need to follow these steps:\n\n1. Convert the file size from IEC to SI units.\n2. Convert the file size from SI units to MB.\n\n### Step 1: Convert IEC to SI units\n\nFirst, we need to convert the file size from IEC units to SI units. The conversion factors are:\n- 1 GiB = 1024 MiB\n- 1 MiB = 1024 KiB\n- 1 KiB = 1024 bytes\n\nSo, 1 GiB = 1024 MiB = 1024 * 1024 KiB = 1024 * 1024 * 1024 bytes.\n\nNow, let\u0027s convert 6 GiB to SI units:\n\\[ 6 \\text{ GiB} = 6 \\times 1024 \\text{ MiB} = 6 \\times 1024 \\times 1024 \\text{ KiB} = 6 \\times 1024 \\times 1024 \\times 1024 \\text{ bytes} \\]\n\n### Step 2: Convert SI to MB\n\nNow, we need to convert the file size from SI units to MB. The conversion factor is:\n- 1 GB = 1000 MB\n- 1 MB = 1000 KB\n- 1 KB = 1000 bytes\n\nSo, 1 GB = 1000 MB = 1000 * 1000 KB = 1000 * 1000 * 1000 bytes.\n\nNow, let\u0027s convert 6 GiB to MB:\n\\[ 6 \\text{ GiB} = 6 \\times 1000 \\text{ MB} = 6 \\times 1000 \\times 1000 \\text{ KB} = 6 \\times 1000 \\times 1000 \\times 1000 \\text{ bytes} \\]\n\n### Final Calculation\n\nNow, we can calculate the final number:\n\\[ 6 \\text{ GiB} = 6 \\times 1024 \\times 1024 \\",
+                     "category":  "unit_conversion"
+                 },
+                 {
+                     "id":  "units_4",
+                     "eval_count":  323,
+                     "prompt":  "A file is 0.8 TB (SI units: 1 GB = 1000 MB, 1 MB = 1000 KB, 1 KB = 1000 bytes). How many GiB is that (IEC units: 1 GiB = 1024 MiB, 1 MiB = 1024 KiB, 1 KiB = 1024 bytes)? Show the formula, then give the final number on its own line.",
+                     "tokens_per_s":  487,
+                     "wall_s":  0.7,
+                     "raw":  "To convert a file size from terabytes (TB) to gigabytes (GiB) using the International Electrotechnical Commission (IEC) units, we need to follow these steps:\n\n1. Convert terabytes (TB) to gigabytes (GB) using the formula:\n   \\[\n   \\text{GB} = \\text{TB} \\times 1000\n   \\]\n   Since 1 TB = 1000 GB, we can use this conversion factor directly.\n\n2. Convert gigabytes (GB) to gigabytes (GiB) using the formula:\n   \\[\n   \\text{GiB} = \\text{GB} \\times 1024\n   \\]\n   Since 1 GB = 1024 GiB, we can use this conversion factor directly.\n\nGiven that the file size is 0.8 TB, we can calculate the equivalent in GiB as follows:\n\n1. Convert TB to GB:\n   \\[\n   0.8 \\text{ TB} \\times 1000 = 800 \\text{ GB}\n   \\]\n\n2. Convert GB to GiB:\n   \\[\n   800 \\text{ GB} \\times 1024 = 800 \\times 1024 = 8,000,000 \\text{ GiB}\n   \\]\n\nTherefore, the file size of 0.8 TB is equivalent to 8,000,000 GiB.",
+                     "category":  "unit_conversion"
+                 },
+                 {
+                     "id":  "tiered_1",
+                     "eval_count":  276,
+                     "prompt":  "A service charges per unit: the first 40 units cost $0.50 each, the next 60 units cost $0.30 each, and every unit after that costs $0.18. What is the total cost for 150 units? Show your working, then give the final total on its own line.",
+                     "tokens_per_s":  484.84,
+                     "wall_s":  0.6,
+                     "raw":  "To calculate the total cost for 150 units, we need to break it down into three parts based on the pricing structure provided:\n\n1. The first 40 units cost $0.50 each.\n2. The next 60 units cost $0.30 each.\n3. The remaining units cost $0.18 each.\n\nLet\u0027s calculate each part separately:\n\n1. Cost for the first 40 units:\n   \\[\n   40 \\text{ units} \\times \\$0.50 \\text{ per unit} = \\$20\n   \\]\n\n2. Cost for the next 60 units:\n   \\[\n   60 \\text{ units} \\times \\$0.30 \\text{ per unit} = \\$18\n   \\]\n\n3. Cost for the remaining 50 units (since 150 - 40 - 60 = 50):\n   \\[\n   50 \\text{ units} \\times \\$0.18 \\text{ per unit} = \\$9\n   \\]\n\nNow, we add up all the costs:\n\\[\n\\$20 + \\$18 + \\$9 = \\$47\n\\]\n\nTherefore, the total cost for 150 units is **\\$47**.",
+                     "category":  "tiered_bill"
+                 },
+                 {
+                     "id":  "tiered_2",
+                     "eval_count":  300,
+                     "prompt":  "A service charges per unit: the first 25 units cost $0.70 each, the next 75 units cost $0.40 each, and every unit after that costs $0.22. What is the total cost for 130 units? Show your working, then give the final total on its own line.",
+                     "tokens_per_s":  485.28,
+                     "wall_s":  0.7,
+                     "raw":  "To calculate the total cost for 130 units, we need to break it down into three parts based on the pricing structure provided:\n\n1. The first 25 units cost $0.70 each.\n2. The next 75 units cost $0.40 each.\n3. The remaining units cost $0.22 each.\n\nLet\u0027s calculate each part separately:\n\n1. Cost for the first 25 units:\n   \\[\n   25 \\text{ units} \\times \\$0.70 \\text{ per unit} = \\$17.50\n   \\]\n\n2. Cost for the next 75 units:\n   \\[\n   75 \\text{ units} \\times \\$0.40 \\text{ per unit} = \\$30.00\n   \\]\n\n3. Cost for the remaining 30 units (since 130 - 25 - 75 = 30):\n   \\[\n   30 \\text{ units} \\times \\$0.22 \\text{ per unit} = \\$6.60\n   \\]\n\nNow, we add up all the costs:\n\\[\n\\$17.50 + \\$30.00 + \\$6.60 = \\$54.10\n\\]\n\nTherefore, the total cost for 130 units is **\\$54.10**.",
+                     "category":  "tiered_bill"
+                 },
+                 {
+                     "id":  "tiered_3",
+                     "eval_count":  293,
+                     "prompt":  "A service charges per unit: the first 80 units cost $0.25 each, the next 120 units cost $0.16 each, and every unit after that costs $0.10. What is the total cost for 260 units? Show your working, then give the final total on its own line.",
+                     "tokens_per_s":  486.93,
+                     "wall_s":  0.6,
+                     "raw":  "To calculate the total cost for 260 units, we need to break down the cost into three parts based on the given pricing structure:\n\n1. The first 80 units cost $0.25 each.\n2. The next 120 units cost $0.16 each.\n3. The remaining units cost $0.10 each.\n\nLet\u0027s calculate each part separately:\n\n1. Cost for the first 80 units:\n   \\[\n   80 \\text{ units} \\times \\$0.25 \\text{ per unit} = \\$20\n   \\]\n\n2. Cost for the next 120 units:\n   \\[\n   120 \\text{ units} \\times \\$0.16 \\text{ per unit} = \\$19.20\n   \\]\n\n3. Cost for the remaining 60 units (since 260 - 80 - 120 = 60):\n   \\[\n   60 \\text{ units} \\times \\$0.10 \\text{ per unit} = \\$6\n   \\]\n\nNow, we add up all the costs:\n\\[\n\\$20 + \\$19.20 + \\$6 = \\$45.20\n\\]\n\nTherefore, the total cost for 260 units is **$45.20**.",
+                     "category":  "tiered_bill"
+                 },
+                 {
+                     "id":  "tiered_4",
+                     "eval_count":  299,
+                     "prompt":  "A service charges per unit: the first 15 units cost $1.40 each, the next 35 units cost $0.90 each, and every unit after that costs $0.55. What is the total cost for 70 units? Show your working, then give the final total on its own line.",
+                     "tokens_per_s":  486.09,
+                     "wall_s":  0.6,
+                     "raw":  "To calculate the total cost for 70 units, we need to break it down into three parts based on the pricing structure provided:\n\n1. The first 15 units cost $1.40 each.\n2. The next 35 units cost $0.90 each.\n3. The remaining units cost $0.55 each.\n\nLet\u0027s calculate each part separately:\n\n1. Cost for the first 15 units:\n   \\[\n   15 \\text{ units} \\times \\$1.40 \\text{ per unit} = \\$21.00\n   \\]\n\n2. Cost for the next 35 units:\n   \\[\n   35 \\text{ units} \\times \\$0.90 \\text{ per unit} = \\$31.50\n   \\]\n\n3. Cost for the remaining 20 units (since 70 - 15 - 35 = 20):\n   \\[\n   20 \\text{ units} \\times \\$0.55 \\text{ per unit} = \\$11.00\n   \\]\n\nNow, we add up all the costs:\n\\[\n\\$21.00 + \\$31.50 + \\$11.00 = \\$63.50\n\\]\n\nTherefore, the total cost for 70 units is **\\$63.50**.",
+                     "category":  "tiered_bill"
+                 },
+                 {
+                     "id":  "negation_1",
+                     "eval_count":  6,
+                     "prompt":  "List exactly three colors. None of them may be green, and none may be yellow. Reply with only the list, one per line.",
+                     "tokens_per_s":  442.64,
+                     "wall_s":  0.1,
+                     "raw":  "red\nblue\npurple",
+                     "category":  "negation_exclusion"
+                 },
+                 {
+                     "id":  "negation_2",
+                     "eval_count":  12,
+                     "prompt":  "List exactly four vegetables. None of them may be carrot, and none may be potato. Reply with only the list, one per line.",
+                     "tokens_per_s":  474.31,
+                     "wall_s":  0,
+                     "raw":  "broccoli\nspinach\nkale\ntomato",
+                     "category":  "negation_exclusion"
+                 },
+                 {
+                     "id":  "negation_3",
+                     "eval_count":  9,
+                     "prompt":  "List exactly three birds. None of them may be an eagle, and none may be a penguin. Reply with only the list, one per line.",
+                     "tokens_per_s":  465.28,
+                     "wall_s":  0,
+                     "raw":  "Eagle\nPenguin\nOwl",
+                     "category":  "negation_exclusion"
+                 },
+                 {
+                     "id":  "negation_4",
+                     "eval_count":  10,
+                     "prompt":  "List exactly five months of the year. None of them may be January, and none may be December. Reply with only the list, one per line.",
+                     "tokens_per_s":  486.26,
+                     "wall_s":  0,
+                     "raw":  "July\nSeptember\nOctober\nNovember\nDecember",
+                     "category":  "negation_exclusion"
+                 },
+                 {
+                     "id":  "json_1",
+                     "eval_count":  34,
+                     "prompt":  "Extract this into JSON with exactly these keys: name, city, phone. Source text: \u0027Marta Kowalski moved to Gdansk last spring.\u0027 If a field is not stated, use null. Reply with only the JSON.",
+                     "tokens_per_s":  482.32,
+                     "wall_s":  0.1,
+                     "raw":  "```json\n{\n  \"name\": \"Marta Kowalski\",\n  \"city\": \"Gdansk\",\n  \"phone\": null\n}\n```",
+                     "category":  "json_missing_field"
+                 },
+                 {
+                     "id":  "json_2",
+                     "eval_count":  31,
+                     "prompt":  "Extract this into JSON with exactly these keys: title, author, year. Source text: \u0027The memoir Winter Ledger was written by Ines Duarte.\u0027 If a field is not stated, use null. Reply with only the JSON.",
+                     "tokens_per_s":  475.8,
+                     "wall_s":  0.1,
+                     "raw":  "```json\n{\n  \"title\": \"Winter Ledger\",\n  \"author\": \"Ines Duarte\",\n  \"year\": null\n}\n```",
+                     "category":  "json_missing_field"
+                 },
+                 {
+                     "id":  "json_3",
+                     "eval_count":  37,
+                     "prompt":  "Extract this into JSON with exactly these keys: product, price, warranty_years. Source text: \u0027The SummitPack 55 costs 189 dollars.\u0027 If a field is not stated, use null. Reply with only the JSON.",
+                     "tokens_per_s":  489.61,
+                     "wall_s":  0.1,
+                     "raw":  "```json\n{\n  \"product\": \"The SummitPack 55\",\n  \"price\": \"189 dollars\",\n  \"warranty_years\": null\n}\n```",
+                     "category":  "json_missing_field"
+                 },
+                 {
+                     "id":  "json_4",
+                     "eval_count":  34,
+                     "prompt":  "Extract this into JSON with exactly these keys: name, email, age. Source text: \u0027Reach Tomas Lind at tomas.lind@example.org for details.\u0027 If a field is not stated, use null. Reply with only the JSON.",
+                     "tokens_per_s":  486.76,
+                     "wall_s":  0.1,
+                     "raw":  "```json\n{\n  \"name\": \"Tomas Lind\",\n  \"email\": \"tomas.lind@example.org\",\n  \"age\": null\n}\n```",
+                     "category":  "json_missing_field"
+                 },
+                 {
+                     "id":  "date_1",
+                     "eval_count":  11,
+                     "prompt":  "Dates here are day-first (DD/MM/YYYY). Convert 07/05/2027 to ISO format YYYY-MM-DD. Reply with only the ISO date.",
+                     "tokens_per_s":  488.48,
+                     "wall_s":  0,
+                     "raw":  "2027-05-07",
+                     "category":  "date_day_first"
+                 },
+                 {
+                     "id":  "date_2",
+                     "eval_count":  11,
+                     "prompt":  "Dates here are day-first (DD/MM/YYYY). Convert 12/01/2026 to ISO format YYYY-MM-DD. Reply with only the ISO date.",
+                     "tokens_per_s":  469.24,
+                     "wall_s":  0,
+                     "raw":  "2026-01-12",
+                     "category":  "date_day_first"
+                 },
+                 {
+                     "id":  "date_3",
+                     "eval_count":  11,
+                     "prompt":  "Dates here are day-first (DD/MM/YYYY). Convert 08/11/2028 to ISO format YYYY-MM-DD. Reply with only the ISO date.",
+                     "tokens_per_s":  470.39,
+                     "wall_s":  0,
+                     "raw":  "2028-11-08",
+                     "category":  "date_day_first"
+                 },
+                 {
+                     "id":  "date_4",
+                     "eval_count":  11,
+                     "prompt":  "Dates here are day-first (DD/MM/YYYY). Convert 06/09/2025 to ISO format YYYY-MM-DD. Reply with only the ISO date.",
+                     "tokens_per_s":  461.76,
+                     "wall_s":  0,
+                     "raw":  "2025-09-06",
+                     "category":  "date_day_first"
+                 },
+                 {
+                     "id":  "copy_1",
+                     "eval_count":  12,
+                     "prompt":  "Reply with exactly this text and nothing else: Rk-4815_Pearl!",
+                     "tokens_per_s":  472.01,
+                     "wall_s":  0,
+                     "raw":  "Rk-4815_Pearl!",
+                     "category":  "copy_exact"
+                 },
+                 {
+                     "id":  "copy_2",
+                     "eval_count":  15,
+                     "prompt":  "Reply with exactly this text and nothing else: Code: BEX-4826/beta_09",
+                     "tokens_per_s":  478.18,
+                     "wall_s":  0.1,
+                     "raw":  "Code: BEX-4826/beta_09",
+                     "category":  "copy_exact"
+                 },
+                 {
+                     "id":  "copy_3",
+                     "eval_count":  14,
+                     "prompt":  "Reply with exactly this text and nothing else: Don\u0027t add a period: Lm-77_Falcon",
+                     "tokens_per_s":  484.7,
+                     "wall_s":  0.1,
+                     "raw":  "Don\u0027t add a period: Lm-77_Falcon",
+                     "category":  "copy_exact"
+                 },
+                 {
+                     "id":  "copy_4",
+                     "eval_count":  14,
+                     "prompt":  "Reply with exactly this text and nothing else: Exact-Text_2027: [keep braces]",
+                     "tokens_per_s":  468.32,
+                     "wall_s":  0,
+                     "raw":  "Exact-Text_2027: [keep braces]",
+                     "category":  "copy_exact"
+                 },
+                 {
+                     "id":  "conditional_1",
+                     "eval_count":  2,
+                     "prompt":  "A rule says: if a number is divisible by 5 AND odd, reply YES; otherwise reply NO. The number is 45. Reply with only YES or NO.",
+                     "tokens_per_s":  553.71,
+                     "wall_s":  0,
+                     "raw":  "NO",
+                     "category":  "conditional_conflict"
+                 },
+                 {
+                     "id":  "conditional_2",
+                     "eval_count":  181,
+                     "prompt":  "A shop gives 25% off orders over $120, but clearance items never get any discount. A clearance item costs $160. What do you pay? Final number on its own line.",
+                     "tokens_per_s":  485.99,
+                     "wall_s":  0.4,
+                     "raw":  "To determine the final price of the clearance item, we need to follow these steps:\n\n1. Identify the original price of the clearance item.\n2. Determine if the order qualifies for the discount.\n3. Calculate the discount amount.\n4. Subtract the discount from the original price.\n\nThe original price of the clearance item is $160. Since the order is over $120, it qualifies for the 25% discount. Let\u0027s calculate the discount amount:\n\n\\[ \\text{Discount Amount} = 25\\% \\times 160 = 0.25 \\times 160 = 40 \\]\n\nNow, subtract the discount amount from the original price:\n\n\\[ \\text{Final Price} = 160 - 40 = 120 \\]\n\nSo, the final price you pay is $120.",
+                     "category":  "conditional_conflict"
+                 },
+                 {
+                     "id":  "conditional_3",
+                     "eval_count":  3,
+                     "prompt":  "Priority rule: Rule A says output BLUE. Rule B, which overrides Rule A, says output AMBER. Which color do you output? One word only.",
+                     "tokens_per_s":  437.38,
+                     "wall_s":  0,
+                     "raw":  "AMBER",
+                     "category":  "conditional_conflict"
+                 },
+                 {
+                     "id":  "conditional_4",
+                     "eval_count":  7,
+                     "prompt":  "A ticket costs $24. Students pay half price, but on holidays everyone pays full price with no student discount. Today is a holiday and you are a student. What do you pay? Final number on its own line.",
+                     "tokens_per_s":  477.26,
+                     "wall_s":  0,
+                     "raw":  "You pay $24.",
+                     "category":  "conditional_conflict"
+                 }
+             ],
+    "digest":  "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+    "ps":  {
+               "models":  [
+                              {
+                                  "name":  "qwen2.5:1.5b",
+                                  "model":  "qwen2.5:1.5b",
+                                  "size":  1360758046,
+                                  "digest":  "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+                                  "details":  {
+                                                  "parent_model":  "",
+                                                  "format":  "gguf",
+                                                  "family":  "qwen2",
+                                                  "families":  [
+                                                                   "qwen2"
+                                                               ],
+                                                  "parameter_size":  "1.5B",
+                                                  "quantization_level":  "Q4_K_M"
+                                              },
+                                  "expires_at":  "2026-12-29T21:31:11.1896834+08:00",
+                                  "size_vram":  1360758046,
+                                  "context_length":  8192,
+                                  "runner":  "llamacpp"
+                              }
+                          ]
+           },
+    "model":  "qwen2.5:1.5b",
+    "set":  "questions32"
+}
+

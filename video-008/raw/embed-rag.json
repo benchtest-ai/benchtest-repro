@@ -1,0 +1,23 @@
+﻿{
+    "query":  "Why did the safety prompt fail?",
+    "scores":  [
+                   {
+                       "doc":  "The guardrail rewrote the string and looped.",
+                       "cosine":  0.5301
+                   },
+                   {
+                       "doc":  "Unit conversion SI versus IEC caused silent errors.",
+                       "cosine":  0.5137
+                   },
+                   {
+                       "doc":  "The raccoon mascot wears amber goggles.",
+                       "cosine":  0.4011
+                   },
+                   {
+                       "doc":  "Whisper large-v3 audits narration transcripts.",
+                       "cosine":  0.4327
+                   }
+               ],
+    "dim":  768
+}
+

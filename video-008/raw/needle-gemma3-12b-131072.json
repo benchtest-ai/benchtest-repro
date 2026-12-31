@@ -1,0 +1,10 @@
+﻿{
+    "ctx":  131072,
+    "pass":  true,
+    "wall_s":  127.7,
+    "prompt_chars":  657636,
+    "model":  "gemma3:12b",
+    "num_ctx":  131072,
+    "raw":  "LANTERN-4826"
+}
+

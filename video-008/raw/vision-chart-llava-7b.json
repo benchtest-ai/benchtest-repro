@@ -1,0 +1,19 @@
+﻿{
+    "rows":  [
+                 {
+                     "raw":  " The image contains text that reads:\n\n- BENCHTEST\n- 183205\n- SILENT FAIL\n- 3 OF 8\n- FAIL\n\nThe text is displayed on a digital interface with a dark background and a series of blue and yellow squares. The interface also features a red button with the word \"FAIL\" on it. ",
+                     "prompt":  "Read all text in this image exactly, line by line."
+                 },
+                 {
+                     "raw":  " The image shows a digital display with various colored shapes. There are two amber circles, which are the yellow circles. There are also three cyan squares, which are the blue squares. ",
+                     "prompt":  "Count the amber circles and the cyan squares. Give both numbers."
+                 },
+                 {
+                     "raw":  " Fail ",
+                     "prompt":  "What word is inside the red outlined box? One word only."
+                 }
+             ],
+    "model":  "llava:7b",
+    "image":  "assets/vision-test-kit6.png"
+}
+

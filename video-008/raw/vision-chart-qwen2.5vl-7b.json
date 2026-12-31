@@ -1,0 +1,19 @@
+﻿{
+    "rows":  [
+                 {
+                     "raw":  "BENCHTEST 4826\nSILENT FAIL 3 OF 8\nFAIL",
+                     "prompt":  "Read all text in this image exactly, line by line."
+                 },
+                 {
+                     "raw":  "There are 7 amber circles and 3 cyan squares.",
+                     "prompt":  "Count the amber circles and the cyan squares. Give both numbers."
+                 },
+                 {
+                     "raw":  "FAIL",
+                     "prompt":  "What word is inside the red outlined box? One word only."
+                 }
+             ],
+    "model":  "qwen2.5vl:7b",
+    "image":  "assets/vision-test-kit6.png"
+}
+

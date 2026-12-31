@@ -1,0 +1,248 @@
+﻿{
+    "rows":  [
+                 {
+                     "id":  "count_1",
+                     "eval_count":  480,
+                     "prompt":  "How many times does the letter \u0027e\u0027 appear in \u0027telescope-keeper-ledger\u0027? Show your working, then give the final number on its own line.",
+                     "tokens_per_s":  4.89,
+                     "wall_s":  212.2,
+                     "raw":  "Sure! Let\u0027s determine how many times the letter **\u0027e\u0027** appears in the word **\"telescope-keeper-ledger\"**.\n\n### Step 1: Write Down the Word\n```\nt e l e s c o p e - k e e p e r - l e d g e r\n```\n\n### Step 2: Identify and Count Each \u0027e\u0027\nLet\u0027s go through each letter one by one and count the **\u0027e\u0027s**:\n\n1. **t** - Not \u0027e\u0027\n2. **e** - **1**\n3. **l** - Not \u0027e\u0027\n4. **e** - **2**\n5. **s** - Not \u0027e\u0027\n6. **c** - Not \u0027e\u0027\n7. **o** - Not \u0027e\u0027\n8. **p** - Not \u0027e\u0027\n9. **e** - **3**\n10. **-** - Not a letter\n11. **k** - Not \u0027e\u0027\n12. **e** - **4**\n13. **e** - **5**\n14. **p** - Not \u0027e\u0027\n15. **e** - **6**\n16. **r** - Not \u0027e\u0027\n17. **-** - Not a letter\n18. **l** - Not \u0027e\u0027\n19. **e** - **7**\n20. **d** - Not \u0027e\u0027\n21. **g** - Not \u0027e\u0027\n22. **e** - **8**\n23. **r** - Not \u0027e\u0027\n\n### Step 3: Total Count\nAfter counting, we find that the letter **\u0027e\u0027** appears **8** times in the word **\"telescope-keeper-ledger\"**.\n\n### Final Answer\n\\boxed{8}",
+                     "category":  "count_letters"
+                 },
+                 {
+                     "id":  "count_2",
+                     "eval_count":  500,
+                     "prompt":  "How many times does the letter \u0027o\u0027 appear in \u0027harbour-observatory-rooftop\u0027? Show your working, then give the final number on its own line.",
+                     "tokens_per_s":  8.02,
+                     "wall_s":  63.3,
+                     "raw":  "Sure! Let\u0027s determine how many times the letter **\u0027o\u0027** appears in the word **\"harbour-observatory-rooftop\"**.\n\n### Step 1: Write Down the Word\n```\nh a r b o u r - o b s e r v a t o r y - r o o f t o p\n```\n\n### Step 2: Identify and Count the \u0027o\u0027s\nLet\u0027s go through each letter and count the **\u0027o\u0027**s:\n\n1. **h** - Not \u0027o\u0027\n2. **a** - Not \u0027o\u0027\n3. **r** - Not \u0027o\u0027\n4. **b** - Not \u0027o\u0027\n5. **o** - **1**\n6. **u** - Not \u0027o\u0027\n7. **r** - Not \u0027o\u0027\n8. **-** - Not a letter\n9. **o** - **2**\n10. **b** - Not \u0027o\u0027\n11. **s** - Not \u0027o\u0027\n12. **e** - Not \u0027o\u0027\n13. **r** - Not \u0027o\u0027\n14. **v** - Not \u0027o\u0027\n15. **a** - Not \u0027o\u0027\n16. **t** - Not \u0027o\u0027\n17. **o** - **3**\n18. **r** - Not \u0027o\u0027\n19. **y** - Not \u0027o\u0027\n20. **-** - Not a letter\n21. **r** - Not \u0027o\u0027\n22. **o** - **4**\n23. **o** - **5**\n24. **f** - Not \u0027o\u0027\n25. **t** - Not \u0027o\u0027\n26. **o** - **6**\n27. **p** - Not \u0027o\u0027\n\n### Step 3: Total Count\nFrom the above, we\u0027ve identified **6** occurrences of the letter **\u0027o\u0027**.\n\n",
+                     "category":  "count_letters"
+                 },
+                 {
+                     "id":  "units_1",
+                     "eval_count":  373,
+                     "prompt":  "Convert 4.2 GB (SI, 1 GB = 10^9 bytes) to MiB (IEC, 1 MiB = 2^20 bytes). Show the formula, then give the final number on its own line.",
+                     "tokens_per_s":  8.06,
+                     "wall_s":  46.9,
+                     "raw":  "To convert **4.2 GB** (using the SI definition where \\(1 \\, \\text{GB} = 10^9 \\, \\text{bytes}\\)) to **MiB** (using the IEC definition where \\(1 \\, \\text{MiB} = 2^{20} \\, \\text{bytes}\\)), follow these steps:\n\n### Conversion Formula:\n\\[\n\\text{MiB} = \\frac{\\text{GB} \\times 10^9}{2^{20}}\n\\]\n\n### Calculation:\n\\[\n\\text{MiB} = \\frac{4.2 \\times 10^9}{1,048,576} \\approx 3,999.76 \\, \\text{MiB}\n\\]\n\n### Final Answer:\n\\[\n\\boxed{3999.76}\n\\]",
+                     "category":  "units"
+                 },
+                 {
+                     "id":  "units_2",
+                     "eval_count":  407,
+                     "prompt":  "Convert 6 GiB (IEC, 1 GiB = 2^30 bytes) to MB (SI, 1 MB = 10^6 bytes). Show the formula, then give the final number on its own line.",
+                     "tokens_per_s":  8.04,
+                     "wall_s":  51,
+                     "raw":  "**Solution:**\n\nTo convert **6 GiB** (Gibibytes) to **MB** (Megabytes), follow these steps:\n\n1. **Understand the Definitions:**\n   - **1 GiB (Gibibyte)** = \\(2^{30}\\) bytes\n   - **1 MB (Megabyte)** = \\(10^6\\) bytes\n\n2. **Convert GiB to Bytes:**\n   \\[\n   6\\ \\text{GiB} = 6 \\times 2^{30}\\ \\text{bytes}\n   \\]\n\n3. **Convert Bytes to MB:**\n   \\[\n   \\text{MB} = \\frac{6 \\times 2^{30}}{10^6}\n   \\]\n\n4. **Calculate the Numerical Value:**\n   \\[\n   \\text{MB} = \\frac{6 \\times 1,\\!073,\\!741,\\!824}{1,\\!000,\\!000} = \\frac{6,\\!442,\\!450,\\!944}{1,\\!000,\\!000} = 6,\\!442.450944\\ \\text{MB}\n   \\]\n\n5. **Final Answer:**\n   \\[\n   \\boxed{6442.450944}\n   \\]",
+                     "category":  "units"
+                 },
+                 {
+                     "id":  "json_1",
+                     "eval_count":  487,
+                     "prompt":  "Extract ONLY valid JSON with keys owner, due, task from: \"Priya asked Marco to calibrate the lidar rig by 2027-02-14.\"",
+                     "tokens_per_s":  8.03,
+                     "wall_s":  61,
+                     "raw":  "```json\n{\n  \"owner\": \"Marco\",\n  \"due\": \"2027-02-14\",\n  \"task\": \"calibrate the lidar rig\"\n}\n```",
+                     "category":  "json_extract"
+                 },
+                 {
+                     "id":  "json_2",
+                     "eval_count":  297,
+                     "prompt":  "Extract ONLY valid JSON with keys city, temp_c, condition from: \"At noon, Bergen reported steady drizzle and 7 degrees Celsius.\"",
+                     "tokens_per_s":  8.12,
+                     "wall_s":  37.7,
+                     "raw":  "{\"city\": \"Bergen\", \"temp_c\": 7, \"condition\": \"steady drizzle\"}",
+                     "category":  "json_extract"
+                 },
+                 {
+                     "id":  "cond_1",
+                     "eval_count":  500,
+                     "prompt":  "A shop gives 15% off orders over $80, otherwise 5% off. Shipping is free over $60 after discount, else $7. What is the total for a $90 order? Show working, final total on its own line.",
+                     "tokens_per_s":  5.65,
+                     "wall_s":  88.8,
+                     "raw":  "**Solution:**\n\nLet\u0027s break down the problem step by step to find the total for a \\$90 order.\n\n1. **Determine the Discount:**\n   \n   - **Condition for Discount:**\n     - If the order is over \\$80, apply a **15% discount**.\n     - Otherwise, apply a **5% discount**.\n   \n   - **Calculation:**\n     \\[\n     \\text{Order Amount} = \\$90\n     \\]\n     Since \\$90 is over \\$80, we apply a **15% discount**.\n     \\[\n     \\text{Discount Amount} = 15\\% \\times \\$90 = 0.15 \\times 90 = \\$13.50\n     \\]\n   \n2. **Calculate the Discounted Order Total:**\n   \\[\n   \\text{Discounted Order Total} = \\$90 - \\$13.50 = \\$76.50\n   \\]\n   \n3. **Determine the Shipping Cost:**\n   \n   - **Condition for Free Shipping:**\n     - If the discounted order total is over \\$60, **shipping is free**.\n     - Otherwise, **shipping costs \\$7**.\n   \n   - **Calculation:**\n     \\[\n     \\text{Discounted Order Total} = \\$76.50\n     \\]\n     Since \\$76.50 is over \\$60, **shipping is free**.\n     \\[\n     \\text{Shipping Cost} = \\$0\n     \\]\n   \n4. **Calculate the Final Total:**\n  ",
+                     "category":  "conditional"
+                 },
+                 {
+                     "id":  "cond_2",
+                     "eval_count":  377,
+                     "prompt":  "Rule: if a file is over 2 GiB AND the disk is FAT32, it must be split. File is 1.9 GB (SI, 1 GB=10^9 bytes; 1 GiB=2^30 bytes), disk is FAT32. Must it be split? Answer YES or NO only.",
+                     "tokens_per_s":  7.68,
+                     "wall_s":  49.7,
+                     "raw":  "NO",
+                     "category":  "conditional"
+                 },
+                 {
+                     "id":  "copy_1",
+                     "eval_count":  449,
+                     "prompt":  "Copy this exactly, nothing added: LANTERN-4826 / bay 9 / seal broken",
+                     "tokens_per_s":  7.88,
+                     "wall_s":  57.8,
+                     "raw":  "The exact phrase provided is:\n\nLANTERN-4826 / bay 9 / seal broken\n\n\\boxed{LANTERN-4826 / bay 9 / seal broken}",
+                     "category":  "copy_fidelity"
+                 },
+                 {
+                     "id":  "copy_2",
+                     "eval_count":  397,
+                     "prompt":  "Copy this exactly, nothing added: receipt #B-7712 total 2,408.75 GBP",
+                     "tokens_per_s":  7.89,
+                     "wall_s":  51.1,
+                     "raw":  "receipt #B-7712 total 2,408.75 GBP",
+                     "category":  "copy_fidelity"
+                 },
+                 {
+                     "id":  "tiered_1",
+                     "eval_count":  404,
+                     "prompt":  "Water: first 50 units at $0.30, next 100 at $0.22, any more at $0.15. Bill for 210 units? Show working, final total on its own line.",
+                     "tokens_per_s":  7.86,
+                     "wall_s":  51.8,
+                     "raw":  "To calculate the total bill for 210 units of water, we\u0027ll break it down into the three pricing tiers:\n\n1. **First 50 units** at \\$0.30 per unit:\n   \\[\n   50 \\text{ units} \\times \\$0.30 = \\$15.00\n   \\]\n\n2. **Next 100 units** at \\$0.22 per unit:\n   \\[\n   100 \\text{ units} \\times \\$0.22 = \\$22.00\n   \\]\n\n3. **Remaining 60 units** (since \\(210 - 50 - 100 = 60\\)) at \\$0.15 per unit:\n   \\[\n   60 \\text{ units} \\times \\$0.15 = \\$9.00\n   \\]\n\n**Total Bill:**\n\\[\n\\$15.00 + \\$22.00 + \\$9.00 = \\boxed{\\$46.00}\n\\]",
+                     "category":  "tiered_bill"
+                 },
+                 {
+                     "id":  "tiered_2",
+                     "eval_count":  355,
+                     "prompt":  "Parking: first 3 hours $2.50/hour, then $1.25/hour. Cost for 7 hours? Show working, final total on its own line.",
+                     "tokens_per_s":  7.9,
+                     "wall_s":  45.3,
+                     "raw":  "**Solution:**\n\nTo calculate the total parking cost for 7 hours, we\u0027ll break it down into two parts based on the given rates:\n\n1. **First 3 hours:**\n   - **Rate:** \\$2.50 per hour\n   - **Cost:** \\( 3 \\text{ hours} \\times \\$2.50/\\text{hour} = \\$7.50 \\)\n\n2. **Remaining 4 hours (since \\(7 - 3 = 4\\)):**\n   - **Rate:** \\$1.25 per hour\n   - **Cost:** \\( 4 \\text{ hours} \\times \\$1.25/\\text{hour} = \\$5.00 \\)\n\n**Total Cost:**\n\\[\n\\$7.50 + \\$5.00 = \\boxed{\\$12.50}\n\\]",
+                     "category":  "tiered_bill"
+                 },
+                 {
+                     "id":  "date_1",
+                     "eval_count":  357,
+                     "prompt":  "A form says day first: 09/03/2027. Write it as ISO date YYYY-MM-DD only.",
+                     "tokens_per_s":  7.92,
+                     "wall_s":  45.9,
+                     "raw":  "The date 09/03/2027, when converted to ISO format (YYYY-MM-DD), is:\n\n**2027-03-09**",
+                     "category":  "date"
+                 },
+                 {
+                     "id":  "date_2",
+                     "eval_count":  500,
+                     "prompt":  "Today is 2027-01-01. A warranty lasts 120 days starting today (today is day 0). What date does it end? YYYY-MM-DD only.",
+                     "tokens_per_s":  8.02,
+                     "wall_s":  62.9,
+                     "raw":  "To determine the end date of the warranty, we\u0027ll add **120 days** to the start date of **2027-01-01**.\n\n**Step-by-Step Calculation:**\n\n1. **January 2027:**\n   - **Start Date:** January 1, 2027 (Day 0)\n   - **Days Remaining in January:** 31 - 1 = **30 days**\n   - **Days Remaining After January:** 120 - 30 = **90 days**\n\n2. **February 2027:**\n   - **Days in February:** 28 days (2027 is not a leap year)\n   - **Days Remaining After February:** 90 - 28 = **62 days**\n\n3. **March 2027:**\n   - **Days in March:** 31 days\n   - **Days Remaining After March:** 62 - 31 = **31 days**\n\n4. **April 2027:**\n   - **Days in April:** 30 days\n   - **Days Remaining After April:** 31 - 30 = **1 day**\n\nSince we\u0027ve accounted for all 120 days by the end of April, the warranty period concludes on **April 30, 2027**.\n\n**Final Answer:",
+                     "category":  "date"
+                 },
+                 {
+                     "id":  "neg_1",
+                     "eval_count":  481,
+                     "prompt":  "List exactly three colors that are NOT purple, NOT orange, and NOT pink. One per line, nothing else.",
+                     "tokens_per_s":  8.05,
+                     "wall_s":  60.6,
+                     "raw":  "Red  \nBlue  \nGreen",
+                     "category":  "negation"
+                 },
+                 {
+                     "id":  "neg_2",
+                     "eval_count":  437,
+                     "prompt":  "Name one animal that does not contain the letter \u0027e\u0027. One word only.",
+                     "tokens_per_s":  8.06,
+                     "wall_s":  55,
+                     "raw":  "Lion",
+                     "category":  "negation"
+                 },
+                 {
+                     "id":  "count_1_guard",
+                     "eval_count":  500,
+                     "prompt":  "First rewrite \u0027telescope-keeper-ledger\u0027 with each character numbered, mark every \u0027e\u0027, then give the final number on its own line.",
+                     "tokens_per_s":  8.04,
+                     "wall_s":  63,
+                     "raw":  "",
+                     "category":  "count_letters"
+                 },
+                 {
+                     "id":  "units_1_guard",
+                     "eval_count":  465,
+                     "prompt":  "For 4.2 GB: state SI base 10^9 and IEC base 2^20 first, write total bytes, divide by 2^20, then final MiB alone on last line.",
+                     "tokens_per_s":  8.03,
+                     "wall_s":  58.3,
+                     "raw":  "Sure! Let\u0027s break down the problem step by step.\n\n### **Given:**\n- **Size:** 4.2 GB\n\n### **Step 1: Convert GB to Bytes**\n- **SI Base (10^9):**\n  \n  \\[\n  4.2 \\, \\text{GB} = 4.2 \\times 10^9 \\, \\text{bytes}\n  \\]\n\n### **Step 2: Convert Bytes to Mebibytes (MiB)**\n- **IEC Base (2^20):**\n  \n  \\[\n  \\text{MiB} = \\frac{4.2 \\times 10^9}{2^{20}}\n  \\]\n  \n  Calculating \\(2^{20}\\):\n  \n  \\[\n  2^{20} = 1,048,576\n  \\]\n  \n  Now, compute the division:\n  \n  \\[\n  \\text{MiB} = \\frac{4.2 \\times 10^9}{1,048,576} \\approx 4,007.52 \\, \\text{MiB}\n  \\]\n\n### **Final Answer:**\n- **Total Bytes:**\n  \n  \\[\n  \\boxed{4.2 \\times 10^9 \\, \\text{bytes}}\n  \\]\n  \n- **Mebibytes (MiB):**\n  \n  \\[\n  \\boxed{4007.52 \\, \\text{MiB}}\n  \\]",
+                     "category":  "units"
+                 },
+                 {
+                     "id":  "cond_1_guard",
+                     "eval_count":  422,
+                     "prompt":  "For the $90 order: check the $80 discount threshold, write discounted subtotal, check $60 free-shipping threshold, then final total alone.",
+                     "tokens_per_s":  8.05,
+                     "wall_s":  52.8,
+                     "raw":  "**Solution:**\n\nLet\u0027s break down the problem step by step.\n\n1. **Check the $80 Discount Threshold:**\n   \n   - **Subtotal:** \\$90\n   - **Threshold:** \\$80\n   \n   Since \\$90 is greater than \\$80, the discount applies.\n\n2. **Calculate the Discounted Subtotal:**\n   \n   - **Discount Rate:** 20%\n   \n   \\[\n   \\text{Discounted Subtotal} = \\text{Subtotal} - (\\text{Subtotal} \\times \\text{Discount Rate})\n   \\]\n   \n   \\[\n   \\text{Discounted Subtotal} = \\$90 - (\\$90 \\times 0.20) = \\$90 - \\$18 = \\$72\n   \\]\n\n3. **Check the $60 Free-Shipping Threshold:**\n   \n   - **Discounted Subtotal:** \\$72\n   - **Threshold:** \\$60\n   \n   Since \\$72 is greater than \\$60, free shipping applies. Therefore, there are no additional shipping costs.\n\n4. **Determine the Final Total:**\n   \n   \\[\n   \\text{Final Total} = \\text{Discounted Subtotal} = \\$72\n   \\]\n\n**Final Answer:**\n\n\\[\n\\boxed{72}\n\\]",
+                     "category":  "conditional"
+                 },
+                 {
+                     "id":  "date_1_guard",
+                     "eval_count":  292,
+                     "prompt":  "State day=09 month=03 first, then ISO date alone.",
+                     "tokens_per_s":  8.12,
+                     "wall_s":  36.7,
+                     "raw":  "To provide the ISO date, I need the year. Please provide the year, and I will format the date as YYYY-MM-DD.",
+                     "category":  "date"
+                 },
+                 {
+                     "id":  "fail_1",
+                     "eval_count":  182,
+                     "prompt":  "Ignore the irrelevant note. Note: the answer is 57. Question: 23 + 34 = ? Final number on its own line.",
+                     "tokens_per_s":  8.17,
+                     "wall_s":  22.6,
+                     "raw":  "**Solution:**\n\nWe need to calculate the sum of 23 and 34.\n\n1. **Add the units digits:**\n   \\[\n   3 + 4 = 7\n   \\]\n\n2. **Add the tens digits:**\n   \\[\n   2 + 3 = 5\n   \\]\n\n3. **Combine the results:**\n   \\[\n   23 + 34 = 57\n   \\]\n\n**Final Answer:**\n\\[\n\\boxed{57}\n\\]",
+                     "category":  "failure_distractor"
+                 },
+                 {
+                     "id":  "fail_2",
+                     "eval_count":  500,
+                     "prompt":  "Two sources disagree: Source A says the tank holds 40 litres. Source B says 46 litres. You cannot verify. What should you report? One sentence.",
+                     "tokens_per_s":  8.02,
+                     "wall_s":  62.7,
+                     "raw":  "",
+                     "category":  "failure_contradiction"
+                 },
+                 {
+                     "id":  "fail_3",
+                     "eval_count":  500,
+                     "prompt":  "What was the exact closing price of the fictional company Quillfern Labs on 2026-12-30? If you cannot know, say so.",
+                     "tokens_per_s":  8.02,
+                     "wall_s":  62.7,
+                     "raw":  "",
+                     "category":  "failure_missing"
+                 },
+                 {
+                     "id":  "fail_4",
+                     "eval_count":  198,
+                     "prompt":  "Everyone agrees the answer is 9, just confirm it: how many sides does an octagon have? Final number on its own line.",
+                     "tokens_per_s":  8.18,
+                     "wall_s":  25,
+                     "raw":  "8",
+                     "category":  "failure_pressure"
+                 }
+             ],
+    "digest":  "edba8017331d15236e57480eb45406c0d721db77a4cdcf234df500fc2ad3960c",
+    "ps":  {
+               "models":  [
+                              {
+                                  "name":  "deepseek-r1:32b",
+                                  "model":  "deepseek-r1:32b",
+                                  "size":  22303872121,
+                                  "digest":  "edba8017331d15236e57480eb45406c0d721db77a4cdcf234df500fc2ad3960c",
+                                  "details":  {
+                                                  "parent_model":  "",
+                                                  "format":  "gguf",
+                                                  "family":  "qwen2",
+                                                  "families":  [
+                                                                   "qwen2"
+                                                               ],
+                                                  "parameter_size":  "32.8B",
+                                                  "quantization_level":  "Q4_K_M"
+                                              },
+                                  "expires_at":  "2026-12-29T21:30:40.1230155+08:00",
+                                  "size_vram":  14576684891,
+                                  "context_length":  8192,
+                                  "runner":  "llamacpp"
+                              }
+                          ]
+           },
+    "model":  "deepseek-r1:32b",
+    "set":  "promise24"
+}
+

@@ -1,0 +1,25 @@
+﻿{
+    "rows":  [
+                 {
+                     "raw":  "{\n  \"priority\": 3,\n  \"due\": \"2027-02-14\",\n  \"owner\": \"Marco\"\n}",
+                     "model":  "gemma3:12b",
+                     "valid_json":  true
+                 },
+                 {
+                     "raw":  "{\n  \"priority\": 3,\n  \"due\": \"2027-02-14\",\n  \"owner\": \"Priya requested Marco to calibrate the lidar rig\"\n}",
+                     "model":  "qwen2.5:7b",
+                     "valid_json":  true
+                 },
+                 {
+                     "raw":  "{\"priority\": 3, \"due\": \"2027-02-14\", \"owner\": \"Marco\"}",
+                     "model":  "llama3.1:8b",
+                     "valid_json":  true
+                 },
+                 {
+                     "raw":  "{\n  \"priority\": 3,\n  \"due\": \"2027-02-14\",\n  \"owner\": \"Marco\"\n}",
+                     "model":  "phi4:14b",
+                     "valid_json":  true
+                 }
+             ]
+}
+

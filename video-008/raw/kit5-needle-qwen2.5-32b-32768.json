@@ -1,0 +1,10 @@
+﻿{
+    "ctx":  32768,
+    "pass":  true,
+    "wall_s":  178.2,
+    "prompt_chars":  164426,
+    "model":  "qwen2.5:32b",
+    "num_ctx":  32768,
+    "raw":  "KESTREL-7391"
+}
+

@@ -1,0 +1,10 @@
+﻿{
+    "ctx":  32768,
+    "pass":  true,
+    "wall_s":  36,
+    "prompt_chars":  164426,
+    "model":  "llama3.1:8b",
+    "num_ctx":  32768,
+    "raw":  "KESTREL-7391"
+}
+

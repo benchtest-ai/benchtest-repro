@@ -1,0 +1,123 @@
+{
+ "video": "video-008-20261230",
+ "date": "2026-12-30",
+ "title": "9 Local AI Models, 22 Checks: Best 17, 128K Memory Invented Codes",
+ "hardware": "RTX 5080 16GB",
+ "engine": "Ollama",
+ "quant": {
+  "qwen2.5:7b Q4_K_M": "1/8 ~171 tokens/s",
+  "qwen2.5:7b Q8_0": "2/8 ~108 tokens/s"
+ },
+ "cloud_fee_usd": 0,
+ "rss": "not measured",
+ "ace": "skipped",
+ "attempts_per_check": 1,
+ "retries": 0,
+ "excluded_defective": [
+  "cond_1_guard (missing 15%/shipping)",
+  "date_1_guard (missing year)"
+ ],
+ "scored_checks": 22,
+ "promise22": [
+  {
+   "model": "qwen2.5:14b",
+   "pass": 17,
+   "median_tps": 65.5
+  },
+  {
+   "model": "qwen2.5:32b",
+   "pass": 17,
+   "median_tps": 8.3
+  },
+  {
+   "model": "phi4:14b",
+   "pass": 16,
+   "median_tps": 91.1
+  },
+  {
+   "model": "deepseek-r1:32b",
+   "pass": 16,
+   "median_tps": 8.0
+  },
+  {
+   "model": "gemma3:12b",
+   "pass": 16,
+   "median_tps": 58.5
+  },
+  {
+   "model": "qwen2.5:7b",
+   "pass": 12,
+   "median_tps": 101.8
+  },
+  {
+   "model": "llama3.1:8b",
+   "pass": 11,
+   "median_tps": 122.5
+  },
+  {
+   "model": "qwen2.5:1.5b",
+   "pass": 11,
+   "median_tps": 484.9
+  },
+  {
+   "model": "mistral:7b",
+   "pass": 10,
+   "median_tps": 176.7
+  }
+ ],
+ "questions32": [
+  {
+   "model": "qwen2.5:32b",
+   "pass": 28
+  },
+  {
+   "model": "phi4:14b",
+   "pass": 26
+  },
+  {
+   "model": "mistral:7b",
+   "pass": 22
+  },
+  {
+   "model": "qwen2.5:1.5b",
+   "pass": 19
+  }
+ ],
+ "needle128k": {
+  "truth": "LANTERN-4826",
+  "ctx": 131072,
+  "rows": [
+   {
+    "model": "gemma3:12b",
+    "pass": true,
+    "wall_s": 127.7,
+    "raw": "LANTERN-4826"
+   },
+   {
+    "model": "llama3.1:8b",
+    "pass": true,
+    "wall_s": 159.8,
+    "raw": "LANTERN-4826"
+   },
+   {
+    "model": "qwen2.5:7b",
+    "pass": false,
+    "wall_s": 32.9,
+    "raw": "420812"
+   },
+   {
+    "model": "qwen2.5:32b",
+    "pass": false,
+    "wall_s": 146.9,
+    "raw": "routinechecks"
+   }
+  ]
+ },
+ "vision": {
+  "truth": "BENCHTEST 4826 / SILENT FAIL 3 OF 8 / FAIL; 7 amber circles, 3 cyan squares",
+  "qwen2.5vl:7b": "3/3",
+  "llava:7b": "4826 read as 183205, counted 2 circles"
+ },
+ "public_link": null,
+ "verified_by_listening": false
+}

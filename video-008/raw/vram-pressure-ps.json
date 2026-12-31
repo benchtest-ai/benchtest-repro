@@ -1,0 +1,46 @@
+﻿{
+    "models":  [
+                   {
+                       "name":  "qwen2.5:7b",
+                       "model":  "qwen2.5:7b",
+                       "size":  4748056984,
+                       "digest":  "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+                       "details":  {
+                                       "parent_model":  "",
+                                       "format":  "gguf",
+                                       "family":  "qwen2",
+                                       "families":  [
+                                                        "qwen2"
+                                                    ],
+                                       "parameter_size":  "7.6B",
+                                       "quantization_level":  "Q4_K_M"
+                                   },
+                       "expires_at":  "2026-12-29T22:27:28.4246126+08:00",
+                       "size_vram":  4748056984,
+                       "context_length":  4096,
+                       "runner":  "llamacpp"
+                   },
+                   {
+                       "name":  "gemma3:12b",
+                       "model":  "gemma3:12b",
+                       "size":  8052235304,
+                       "digest":  "b92b218582c521ba287f38f1d6057dcd3c6cbff036f13cac97b5d861f5e58ec3",
+                       "details":  {
+                                       "parent_model":  "",
+                                       "format":  "gguf",
+                                       "family":  "gemma3",
+                                       "families":  [
+                                                        "gemma3",
+                                                        "clip"
+                                                    ],
+                                       "parameter_size":  "11.8B",
+                                       "quantization_level":  "Q4_K_M"
+                                   },
+                       "expires_at":  "2026-12-29T22:27:02.3635324+08:00",
+                       "size_vram":  8052235304,
+                       "context_length":  4096,
+                       "runner":  "llamacpp"
+                   }
+               ]
+}
+

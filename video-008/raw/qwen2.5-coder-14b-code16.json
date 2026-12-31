@@ -1,0 +1,176 @@
+﻿{
+    "rows":  [
+                 {
+                     "id":  "code_1",
+                     "eval_count":  32,
+                     "prompt":  "Write a Python function chunked(xs, n) yielding lists of length n (last may be shorter). Code only.",
+                     "tokens_per_s":  88.95,
+                     "wall_s":  56.4,
+                     "raw":  "```python\ndef chunked(xs, n):\n    for i in range(0, len(xs), n):\n        yield xs[i:i+n]\n```",
+                     "category":  "coding"
+                 },
+                 {
+                     "id":  "code_2",
+                     "eval_count":  39,
+                     "prompt":  "Find the bug, one sentence: def first(xs): return xs[0]  # called with []",
+                     "tokens_per_s":  90.75,
+                     "wall_s":  0.5,
+                     "raw":  "The bug is that the function `first` will raise an `IndexError` when called with an empty list `[]` because it attempts to access the first element of an empty list.",
+                     "category":  "coding"
+                 },
+                 {
+                     "id":  "code_3",
+                     "eval_count":  51,
+                     "prompt":  "Find the bug, one sentence: d={}; print(d[\"missing\"])",
+                     "tokens_per_s":  89.03,
+                     "wall_s":  0.7,
+                     "raw":  "The bug in the code is that it attempts to access a key \"missing\" in the dictionary `d`, which is empty and does not contain any keys. This will raise a `KeyError` because the key is not found in the dictionary.",
+                     "category":  "coding"
+                 },
+                 {
+                     "id":  "code_4",
+                     "eval_count":  88,
+                     "prompt":  "Write Python to parse \u00272027-03-09\u0027 to a date and subtract 45 days, print ISO. Code only.",
+                     "tokens_per_s":  90.02,
+                     "wall_s":  1,
+                     "raw":  "```python\nfrom datetime import datetime, timedelta\n\n# Parse the date string to a datetime object\ndate_str = \u00272027-03-09\u0027\ndate_obj = datetime.strptime(date_str, \u0027%Y-%m-%d\u0027)\n\n# Subtract 45 days\nnew_date_obj = date_obj - timedelta(days=45)\n\n# Print the new date in ISO format\nprint(new_date_obj.isoformat())\n```",
+                     "category":  "coding"
+                 },
+                 {
+                     "id":  "code_5",
+                     "eval_count":  44,
+                     "prompt":  "Find the bug, one sentence: x=0.1+0.7; assert x==0.8",
+                     "tokens_per_s":  90.44,
+                     "wall_s":  0.5,
+                     "raw":  "The bug is that due to the way floating-point numbers are represented in computers, the sum of 0.1 and 0.7 may not exactly equal 0.8, leading to a failed assertion.",
+                     "category":  "coding"
+                 },
+                 {
+                     "id":  "code_6",
+                     "eval_count":  36,
+                     "prompt":  "Write a Python function count_vowels(s) case-insensitive. Code only.",
+                     "tokens_per_s":  90.22,
+                     "wall_s":  0.5,
+                     "raw":  "```python\ndef count_vowels(s):\n    vowels = \u0027aeiouAEIOU\u0027\n    return sum(1 for char in s if char in vowels)\n```",
+                     "category":  "coding"
+                 },
+                 {
+                     "id":  "code_7",
+                     "eval_count":  31,
+                     "prompt":  "Find the bug, one sentence: def tag(x, seen=set()): seen.add(x); return seen",
+                     "tokens_per_s":  90.86,
+                     "wall_s":  0.4,
+                     "raw":  "The bug in the code is that the default argument `seen=set()` is mutable and will retain its state between function calls, leading to unexpected behavior.",
+                     "category":  "coding"
+                 },
+                 {
+                     "id":  "code_8",
+                     "eval_count":  151,
+                     "prompt":  "SQL: table sales(id, region, amount). Write query: total per region, only totals over 500, sorted desc. Query only.",
+                     "tokens_per_s":  88.94,
+                     "wall_s":  1.8,
+                     "raw":  "Certainly! Here is the SQL query that will give you the total sales amount per region, but only for regions where the total is over 500, sorted in descending order:\n\n```sql\nSELECT region, SUM(amount) AS total_amount\nFROM sales\nGROUP BY region\nHAVING SUM(amount) \u003e 500\nORDER BY total_amount DESC;\n```\n\nThis query does the following:\n1. Selects the `region` and the sum of `amount` for each region.\n2. Groups the results by `region`.\n3. Filters the groups to include only those with a total amount greater than 500 using the `HAVING` clause.\n4. Orders the results by the total amount in descending order.",
+                     "category":  "coding"
+                 },
+                 {
+                     "id":  "code_9",
+                     "eval_count":  21,
+                     "prompt":  "Write a Python function merge_dicts(a, b) where b wins on conflict, inputs unmodified. Code only.",
+                     "tokens_per_s":  92.04,
+                     "wall_s":  0.3,
+                     "raw":  "```python\ndef merge_dicts(a, b):\n    return {**a, **b}\n```",
+                     "category":  "coding"
+                 },
+                 {
+                     "id":  "code_10",
+                     "eval_count":  49,
+                     "prompt":  "Find the bug, one sentence: for i in range(1, 10): print(i)  # should include 10",
+                     "tokens_per_s":  89.57,
+                     "wall_s":  0.6,
+                     "raw":  "The bug is that the `range(1, 10)` function generates numbers from 1 to 9, excluding 10. To include 10, you should use `range(1, 11)`.",
+                     "category":  "coding"
+                 },
+                 {
+                     "id":  "code_11",
+                     "eval_count":  82,
+                     "prompt":  "Write Python to read a UTF-8 text file path p and count lines containing \"FAIL\". Code only.",
+                     "tokens_per_s":  89.52,
+                     "wall_s":  1,
+                     "raw":  "```python\ndef count_fail_lines(file_path):\n    count = 0\n    with open(file_path, \u0027r\u0027, encoding=\u0027utf-8\u0027) as file:\n        for line in file:\n            if \u0027FAIL\u0027 in line:\n                count += 1\n    return count\n\n# Example usage:\n# p = \u0027path_to_your_file.txt\u0027\n# print(count_fail_lines(p))\n```",
+                     "category":  "coding"
+                 },
+                 {
+                     "id":  "code_12",
+                     "eval_count":  22,
+                     "prompt":  "Find the bug, one sentence: s=\"abc\"; s[0]=\"z\"",
+                     "tokens_per_s":  91.82,
+                     "wall_s":  0.3,
+                     "raw":  "The bug is that strings in Python are immutable, so you cannot change individual characters in a string directly.",
+                     "category":  "coding"
+                 },
+                 {
+                     "id":  "code_13",
+                     "eval_count":  25,
+                     "prompt":  "Write a Python function flatten_once(xss) flattening one level. Code only.",
+                     "tokens_per_s":  91.39,
+                     "wall_s":  0.3,
+                     "raw":  "```python\ndef flatten_once(xss):\n    return [item for sublist in xss for item in sublist]\n```",
+                     "category":  "coding"
+                 },
+                 {
+                     "id":  "code_14",
+                     "eval_count":  32,
+                     "prompt":  "Find the bug, one sentence: import json; json.loads(\"{bad}\")",
+                     "tokens_per_s":  90.66,
+                     "wall_s":  0.4,
+                     "raw":  "The bug is that the string \"{bad}\" is not a valid JSON format. JSON requires double quotes for strings, so it should be \"{\\\"bad\\\"}\".",
+                     "category":  "coding"
+                 },
+                 {
+                     "id":  "code_15",
+                     "eval_count":  69,
+                     "prompt":  "Write Python using pathlib to list *.png files in folder p sorted by name. Code only.",
+                     "tokens_per_s":  89.56,
+                     "wall_s":  0.8,
+                     "raw":  "```python\nfrom pathlib import Path\n\n# Define the folder path\nfolder_path = Path(\u0027p\u0027)\n\n# List all .png files in the folder and sort them by name\npng_files = sorted(folder_path.glob(\u0027*.png\u0027))\n\n# Print the sorted list of .png files\nfor file in png_files:\n    print(file)\n```",
+                     "category":  "coding"
+                 },
+                 {
+                     "id":  "code_16",
+                     "eval_count":  21,
+                     "prompt":  "SQL: table users(id, name, created_at). Write query: 10 most recent users. Query only.",
+                     "tokens_per_s":  91.47,
+                     "wall_s":  0.3,
+                     "raw":  "```sql\nSELECT * FROM users\nORDER BY created_at DESC\nLIMIT 10;\n```",
+                     "category":  "coding"
+                 }
+             ],
+    "digest":  "9ec8897f747e246e970bc5cfdda85d22f1123dc2e3d34978a010a75968716849",
+    "ps":  {
+               "models":  [
+                              {
+                                  "name":  "qwen2.5-coder:14b",
+                                  "model":  "qwen2.5-coder:14b",
+                                  "size":  10404390501,
+                                  "digest":  "9ec8897f747e246e970bc5cfdda85d22f1123dc2e3d34978a010a75968716849",
+                                  "details":  {
+                                                  "parent_model":  "",
+                                                  "format":  "gguf",
+                                                  "family":  "qwen2",
+                                                  "families":  [
+                                                                   "qwen2"
+                                                               ],
+                                                  "parameter_size":  "14.8B",
+                                                  "quantization_level":  "Q4_K_M"
+                                              },
+                                  "expires_at":  "2026-12-29T21:58:00.0520902+08:00",
+                                  "size_vram":  10404390501,
+                                  "context_length":  8192,
+                                  "runner":  "llamacpp"
+                              }
+                          ]
+           },
+    "model":  "qwen2.5-coder:14b",
+    "set":  "code16"
+}
+

@@ -1,0 +1,30 @@
+﻿{
+    "rows":  [
+                 {
+                     "roundtrip_en":  "I am very happy to meet you, please take care of me, I am very grateful for your help.",
+                     "summary2":  "The laboratory evaluated eight tasks, with three passing, three failing silently due to unit conversion errors, and two yielding no answer. The guardrail offered no assistance to any of the three silent failures.",
+                     "model":  "gemma3:12b",
+                     "zh_tw":  "實驗室測試了八項任務。其中有三項通過，有三項靜默失敗，還有兩項沒有產生任何結果。護欄沒有拯救任何失敗的任務。單位換算錯誤是最常見的靜默失敗原因。"
+                 },
+                 {
+                     "roundtrip_en":  "?????????????,??????,?????????????????????????????????? \n\nThis appears to be a string of question marks and commas with no actual text. If you intended to input actual text, please provide the correct text and I\u0027ll be happy to translate it for you.",
+                     "summary2":  "The laboratory tested eight tasks, with three passing, three failing silently, and two producing no answer; the guardrail rescued none of the failures. Unit conversion errors were the most common cause of the silent failures.",
+                     "model":  "qwen2.5:7b",
+                     "zh_tw":  "實驗室測試了八個任務。三個通過了，三個靜默失敗，兩個沒有回答。防護欄救不了任何失敗。單位轉換錯誤是最常見的靜默失敗。"
+                 },
+                 {
+                     "roundtrip_en":  "The text you\u0027ve provided appears to be乱码 (garbled or unreadable code) and doesn\u0027t form coherent words or phrases in any language, including Chinese. Therefore, it cannot be accurately translated into English. Could you please provide a clear text for translation?",
+                     "summary2":  "The laboratory tested eight tasks, with three passing, three failing silently due to unit conversion errors, and two producing no answer; the guardrail failed to rescue any of these failures.",
+                     "model":  "qwen2.5:14b",
+                     "zh_tw":  "實驗室測試了八項任務。三項通過，三項默默地失敗，兩項沒有任何回應。防護欄沒有拯救任何失敗的情況。單位轉換錯誤是最常見的沉默失敗原因。"
+                 },
+                 {
+                     "roundtrip_en":  "The world is a book, and those who do not travel read only one page.",
+                     "summary2":  "The laboratory tested eight tasks, with three passing, three failing silently, and two producing no answer. Unit conversion errors were the most common silent failure, accounting for three of the tasks that failed silently.",
+                     "model":  "llama3.1:8b",
+                     "zh_tw":  "實驗室測試了八個任務。 三個通過，三個靜默失敗，兩個沒有答案。 保護欄沒有拯救任何失敗。 單位轉換錯誤是最常見的靜默失敗。"
+                 }
+             ],
+    "source":  "The laboratory tested eight tasks. Three passed, three failed silently, and two produced no answer. The guardrail rescued none of the failures. Unit conversion errors were the most common silent failure."
+}
+

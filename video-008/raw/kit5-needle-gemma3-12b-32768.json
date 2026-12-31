@@ -1,0 +1,10 @@
+﻿{
+    "ctx":  32768,
+    "pass":  true,
+    "wall_s":  61.6,
+    "prompt_chars":  164426,
+    "model":  "gemma3:12b",
+    "num_ctx":  32768,
+    "raw":  "KESTREL-7391"
+}
+
