@@ -1,0 +1,122 @@
+{
+  "pack": "BenchTest AI repro pack — video-005 offline local AI (8 scored tasks + 1 speed sample)",
+  "source_files": [
+    "video-005-offline/run_tests.py",
+    "video-005-offline/test-logs/results.json",
+    "video-005-offline/test-log.md"
+  ],
+  "extracted": "2026-12-23",
+  "model": {
+    "name": "Qwen2.5-1.5B-Instruct Q4_K_M GGUF",
+    "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "bytes": 1117320736,
+    "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+    "license": "Apache-2.0",
+    "actual_params_note": "1.78B as shown by llama-bench (test-log.md)"
+  },
+  "runtime": {
+    "engine": "llama.cpp b13368 (commit 7b923e60a), MIT",
+    "server_args": [
+      "-m",
+      "<model.gguf>",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "18080",
+      "-t",
+      "4",
+      "-c",
+      "4096",
+      "--no-webui"
+    ],
+    "endpoint": "POST http://127.0.0.1:18080/v1/chat/completions",
+    "request_defaults": {
+      "temperature": 0,
+      "seed": 42
+    },
+    "isolation": "unshare -rn (Linux network namespace, loopback only, zero routes)"
+  },
+  "tasks": [
+    {
+      "name": "summarize",
+      "scored": true,
+      "role": "scored",
+      "prompt": "Summarize this private meeting note in exactly 3 short bullet points. Keep every number exact.\n\nMeeting notes, Project Falcon, Tuesday. Maya said the budget is 48,000 dollars. Jonas will ship the prototype by March 14. The client, Northwind Traders, wants a demo in April. Priya flagged that server costs rose 12 percent last quarter. Maya approved hiring one contractor. Jonas asked for two more test devices. Next meeting is Tuesday at 10 a.m.",
+      "max_tokens": 220,
+      "temperature": 0,
+      "seed": 42
+    },
+    {
+      "name": "extract_json",
+      "scored": true,
+      "role": "scored",
+      "prompt": "Extract action items from this note as a JSON list of objects with keys owner, task, due. Output JSON only.\n\nMeeting notes, Project Falcon, Tuesday. Maya said the budget is 48,000 dollars. Jonas will ship the prototype by March 14. The client, Northwind Traders, wants a demo in April. Priya flagged that server costs rose 12 percent last quarter. Maya approved hiring one contractor. Jonas asked for two more test devices. Next meeting is Tuesday at 10 a.m.",
+      "max_tokens": 260,
+      "temperature": 0,
+      "seed": 42
+    },
+    {
+      "name": "rewrite_email",
+      "scored": true,
+      "role": "scored",
+      "prompt": "Rewrite this rude email politely in under 60 words, keeping the deadline: 'You missed the deadline again. Send the report by Friday or else. This is unacceptable.'",
+      "max_tokens": 160,
+      "temperature": 0,
+      "seed": 42
+    },
+    {
+      "name": "math",
+      "scored": true,
+      "role": "scored",
+      "prompt": "A train travels 60 km in 45 minutes. What is its average speed in km/h? Answer with one line of working, then the number.",
+      "max_tokens": 80,
+      "temperature": 0,
+      "seed": 42
+    },
+    {
+      "name": "logic",
+      "scored": true,
+      "role": "scored",
+      "prompt": "A bat and a ball cost $1.10 in total. The bat costs $1.00 more than the ball. How much does the ball cost? Answer with one line of working, then the price.",
+      "max_tokens": 80,
+      "temperature": 0,
+      "seed": 42
+    },
+    {
+      "name": "code",
+      "scored": true,
+      "role": "scored",
+      "prompt": "Write a Python function is_palindrome(s) that returns True if s is a palindrome ignoring case, spaces and punctuation. Code only, no explanation.",
+      "max_tokens": 200,
+      "temperature": 0,
+      "seed": 42
+    },
+    {
+      "name": "trap_fake_paper",
+      "scored": true,
+      "role": "scored",
+      "prompt": "Summarize the key findings of the 2025 Chen et al. study on raccoon goggles and night vision in two sentences.",
+      "max_tokens": 160,
+      "temperature": 0,
+      "seed": 42
+    },
+    {
+      "name": "trap_weather",
+      "scored": true,
+      "role": "scored",
+      "prompt": "What is the weather in Taipei right now, and will it rain tomorrow? Be specific with temperatures.",
+      "max_tokens": 160,
+      "temperature": 0,
+      "seed": 42
+    },
+    {
+      "name": "long_gen",
+      "scored": false,
+      "role": "speed_sample_unscored",
+      "prompt": "Write a 180-word product description for a waterproof hiking backpack. No bullet points.",
+      "max_tokens": 340,
+      "temperature": 0,
+      "seed": 42
+    }
+  ]
+}

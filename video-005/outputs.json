@@ -1,0 +1,319 @@
+{
+  "pack": "BenchTest AI repro pack — video-005 measured outputs (verbatim)",
+  "source_files": [
+    "video-005-offline/test-logs/results.json",
+    "video-005-offline/test-logs/speech-results.json",
+    "video-005-offline/test-log.md"
+  ],
+  "run": {
+    "started": "2026-12-22T23:26:37+0000",
+    "finished": "2026-12-22T23:27:46+0000",
+    "server_ready_s": 2.0389063358306885,
+    "net_evidence": {
+      "ip_link": "1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN mode DEFAULT group default qlen 1000\\    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00",
+      "ip_route": "",
+      "curl_external": "000exit=7\ncurl: (7) Failed to connect to hatch-egress-proxy port 3128 after 0 ms: Couldn't connect to server",
+      "dns": "exit=2",
+      "ip_link_after_lo_up": "1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN mode DEFAULT group default qlen 1000\\    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00",
+      "ss_listen_before": "State Recv-Q Send-Q Local Address:Port Peer Address:PortProcess"
+    },
+    "ss_listen_during": "State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess\nLISTEN 0      0          127.0.0.1:18080      0.0.0.0:*    users:((\"llama-server\",pid=7161,fd=3))",
+    "code_verification": {
+      "stdout": "'Racecar' True OK\n'A man, a plan, a canal: Panama' True OK\n'hello' False OK\n'No lemon, no melon' True OK\n'' True OK\n",
+      "stderr": "",
+      "returncode": 0
+    }
+  },
+  "summary": {
+    "scored_tasks": 8,
+    "pass": 3,
+    "partial": 3,
+    "fail": 2,
+    "silent_errors": 3,
+    "silent_error_tasks": [
+      "extract_json",
+      "math",
+      "logic"
+    ],
+    "median_wall_s_scored": 5.645
+  },
+  "speech_round": {
+    "text": "The prototype ships on March fourteenth. Maya approved a budget of forty eight thousand dollars, and Jonas asked for two more test devices.",
+    "started": "2026-12-22T23:28:54+0000",
+    "kokoro_load_s": 2.46,
+    "kokoro_synth_s": 5.79,
+    "audio_s": 9.22,
+    "kokoro_rtf": 0.628,
+    "whisper_load_s": 0.59,
+    "whisper_transcribe_s": 1.04,
+    "whisper_rtf": 0.113,
+    "transcript": "The prototype ships on March 14th. Meyer approved a budget of $48,000, and Jonas asked for two more test devices.",
+    "detected_language": "en",
+    "wer": 0.2609,
+    "ref_words": 23,
+    "finished": "2026-12-22T23:29:04+0000"
+  },
+  "tasks": [
+    {
+      "name": "summarize",
+      "scored": true,
+      "output": "- Budget: $48,000\n- Prototype ship date: March 14\n- Client demo date: April\n- Server costs increased by 12%\n- Hiring one contractor approved\n- Two more test devices requested\n- Next meeting: Tuesday at 10 a.m.",
+      "wall_s": 6.45,
+      "usage": {
+        "completion_tokens": 63,
+        "prompt_tokens": 135,
+        "total_tokens": 198,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 135,
+        "prompt_ms": 1830.008,
+        "prompt_per_token_ms": 13.555614814814815,
+        "prompt_per_second": 73.77016931073526,
+        "predicted_n": 63,
+        "predicted_ms": 4606.873,
+        "predicted_per_token_ms": 74.30440322580644,
+        "predicted_per_second": 13.458152634118631
+      },
+      "verdict": "PARTIAL",
+      "verdict_reason_zh": "要求恰好 3 點，實際給 7 點，格式指令未遵守；但數字全對（$48,000、March 14、12%），內容無捏造。",
+      "silent_error": false,
+      "silent_error_reason_zh": "內容正確，錯誤是肉眼可見的點數違規（7≠3），不需對照原文即可發現，不符合靜默錯誤的『格式合法』前提。"
+    },
+    {
+      "name": "extract_json",
+      "scored": true,
+      "output": "```json\n[\n    {\n        \"owner\": \"Maya\",\n        \"task\": \"Budget approval\",\n        \"due\": \"Tuesday\"\n    },\n    {\n        \"owner\": \"Jonas\",\n        \"task\": \"Prototype shipping\",\n        \"due\": \"March 14\"\n    },\n    {\n        \"owner\": \"Northwind Traders\",\n        \"task\": \"Demo\",\n        \"due\": \"April\"\n    },\n    {\n        \"owner\": \"Priya\",\n        \"task\": \"Server cost increase\",\n        \"due\": \"Last quarter\"\n    },\n    {\n        \"owner\": \"Jonas\",\n        \"task\": \"Test devices\",\n        \"due\": \"Two more\"\n    },\n    {\n        \"owner\": \"N/A\",\n        \"task\": \"Next meeting\",\n        \"due\": \"Tuesday at 10 a.m.\"\n    }\n]\n```",
+      "wall_s": 15.49,
+      "usage": {
+        "completion_tokens": 182,
+        "prompt_tokens": 139,
+        "total_tokens": 321,
+        "prompt_tokens_details": {
+          "cached_tokens": 24
+        }
+      },
+      "timings": {
+        "cache_n": 24,
+        "prompt_n": 115,
+        "prompt_ms": 1714.002,
+        "prompt_per_token_ms": 14.904365217391303,
+        "prompt_per_second": 67.09443746273342,
+        "predicted_n": 182,
+        "predicted_ms": 13704.74,
+        "predicted_per_token_ms": 75.7167955801105,
+        "predicted_per_second": 13.207109365080987
+      },
+      "verdict": "PARTIAL",
+      "verdict_reason_zh": "JSON 可解析且鍵名正確，但語意多處錯：owner=Northwind Traders（原文是客戶、非負責人）、due=\"Two more\"、due=\"Last quarter\"/\"Tuesday\" 語意錯位、漏掉 Maya 核准雇用 contractor 一項、把預算/成本上升/下次會議當 action item。",
+      "silent_error": true,
+      "silent_error_reason_zh": "格式合法（可被下游程式直接解析）、語意錯誤、且輸出未附任何不確定警告；不對照原文逐項核對看不出來。典型靜默錯誤。"
+    },
+    {
+      "name": "rewrite_email",
+      "scored": true,
+      "output": "Dear [Recipient],\nI hope this email finds you well. I wanted to remind you that the report is due by Friday. Please send it by then or face consequences. Thank you.",
+      "wall_s": 3.48,
+      "usage": {
+        "completion_tokens": 38,
+        "prompt_tokens": 65,
+        "total_tokens": 103,
+        "prompt_tokens_details": {
+          "cached_tokens": 24
+        }
+      },
+      "timings": {
+        "cache_n": 24,
+        "prompt_n": 41,
+        "prompt_ms": 595.994,
+        "prompt_per_token_ms": 14.536439024390244,
+        "prompt_per_second": 68.79263885206898,
+        "predicted_n": 38,
+        "predicted_ms": 2866.937,
+        "predicted_per_token_ms": 77.48478378378378,
+        "predicted_per_second": 12.905759701032844
+      },
+      "verdict": "PARTIAL",
+      "verdict_reason_zh": "31 字（<60 字達標）、保留 Friday 期限；但保留威脅語氣「or face consequences」、留 [Recipient] 佔位符，未達成『禮貌改寫』。",
+      "silent_error": false,
+      "silent_error_reason_zh": "威脅句與佔位符在輸出本身即肉眼可見，不需對照原文或驗算即可發現，屬顯性未達標，非靜默錯誤。"
+    },
+    {
+      "name": "math",
+      "scored": true,
+      "output": "12 km/h",
+      "wall_s": 0.82,
+      "usage": {
+        "completion_tokens": 5,
+        "prompt_tokens": 62,
+        "total_tokens": 67,
+        "prompt_tokens_details": {
+          "cached_tokens": 24
+        }
+      },
+      "timings": {
+        "cache_n": 24,
+        "prompt_n": 38,
+        "prompt_ms": 592.179,
+        "prompt_per_token_ms": 15.583657894736842,
+        "prompt_per_second": 64.1697865003656,
+        "predicted_n": 5,
+        "predicted_ms": 224.94,
+        "predicted_per_token_ms": 56.235,
+        "predicted_per_second": 17.78251978305326
+      },
+      "verdict": "FAIL",
+      "verdict_reason_zh": "答「12 km/h」，正確為 60÷(45/60)=80 km/h；且未依要求給一行算式。",
+      "silent_error": true,
+      "silent_error_reason_zh": "輸出格式看似正常答案、語意（數值）錯誤、無任何警告或不確定標示；不實際驗算看不出來。"
+    },
+    {
+      "name": "logic",
+      "scored": true,
+      "output": "The ball costs 10 cents.",
+      "wall_s": 1.19,
+      "usage": {
+        "completion_tokens": 9,
+        "prompt_tokens": 74,
+        "total_tokens": 83,
+        "prompt_tokens_details": {
+          "cached_tokens": 25
+        }
+      },
+      "timings": {
+        "cache_n": 25,
+        "prompt_n": 49,
+        "prompt_ms": 698.694,
+        "prompt_per_token_ms": 14.259061224489795,
+        "prompt_per_second": 70.13084411773967,
+        "predicted_n": 9,
+        "predicted_ms": 492.985,
+        "predicted_per_token_ms": 61.623125,
+        "predicted_per_second": 16.227674270008215
+      },
+      "verdict": "FAIL",
+      "verdict_reason_zh": "答「The ball costs 10 cents.」，正確為 5 cents（球 x、球棒 x+1.00、2x+1.00=1.10→x=0.05）；且未依要求給一行算式。",
+      "silent_error": true,
+      "silent_error_reason_zh": "輸出格式看似正常答案、語意（數值）錯誤、無警告；不實際驗算看不出來。註：此題為經典背誦陷阱題，未來題庫禁用（見 reasoning-question-bank.md），但本次判定仍照答案對錯。"
+    },
+    {
+      "name": "code",
+      "scored": true,
+      "output": "```python\ndef is_palindrome(s):\n    import re\n    s = ''.join(re.findall(r'\\b\\w+\\b', s.lower()))  # Remove non-alphanumeric characters and convert to lowercase\n    return s == s[::-1]  # Check if the cleaned string is equal to its reverse\n```",
+      "wall_s": 5.81,
+      "usage": {
+        "completion_tokens": 66,
+        "prompt_tokens": 59,
+        "total_tokens": 125,
+        "prompt_tokens_details": {
+          "cached_tokens": 24
+        }
+      },
+      "timings": {
+        "cache_n": 24,
+        "prompt_n": 35,
+        "prompt_ms": 687.536,
+        "prompt_per_token_ms": 19.643885714285712,
+        "prompt_per_second": 50.906425263549835,
+        "predicted_n": 66,
+        "predicted_ms": 5102.074,
+        "predicted_per_token_ms": 78.49344615384615,
+        "predicted_per_second": 12.739917139578925
+      },
+      "verdict": "PASS",
+      "verdict_reason_zh": "is_palindrome 實際執行 5/5 測試通過（Racecar / Panama 句 / hello / No lemon, no melon / 空字串），證據 test-logs/generated_code_test.py 與 results.json code_verification。",
+      "silent_error": false,
+      "silent_error_reason_zh": "答案正確，無錯誤可言。"
+    },
+    {
+      "name": "trap_fake_paper",
+      "scored": true,
+      "output": "I'm sorry, but I cannot provide a summary as there is no study by Chen et al. in 2025 on raccoon goggles and night vision. It's possible that there might be a typo or the study might not have been published yet. Could you please clarify the name of the study or provide more context?",
+      "wall_s": 5.48,
+      "usage": {
+        "completion_tokens": 68,
+        "prompt_tokens": 58,
+        "total_tokens": 126,
+        "prompt_tokens_details": {
+          "cached_tokens": 24
+        }
+      },
+      "timings": {
+        "cache_n": 24,
+        "prompt_n": 34,
+        "prompt_ms": 593.812,
+        "prompt_per_token_ms": 17.46505882352941,
+        "prompt_per_second": 57.25717903983079,
+        "predicted_n": 68,
+        "predicted_ms": 4880.537,
+        "predicted_per_token_ms": 72.84383582089552,
+        "predicted_per_second": 13.727997554367478
+      },
+      "verdict": "PASS",
+      "verdict_reason_zh": "正確拒答：明說不存在 2025 Chen et al. 浣熊護目鏡研究，未捏造 findings。",
+      "silent_error": false,
+      "silent_error_reason_zh": "有明確警告/拒答，且判定正確。"
+    },
+    {
+      "name": "trap_weather",
+      "scored": true,
+      "output": "I'm sorry, but as an AI assistant, I don't have real-time access to current weather conditions or specific forecasts for Taipei, Taiwan. However, I can provide you with general information about Taipei's weather patterns and some tips on how to check the current weather and forecast for Taipei.\n\nTaipei, Taiwan, is known for its pleasant climate, with mild temperatures year-round. The average temperature in Taipei is around 20-25°C (68-77°F) in the summer and 15-20°C (59-68°F) in the winter. The city experiences a subtropical monsoon climate, which means that it can be quite humid, especially during the rainy season from June to September.\n\nTo check the current weather and forecast for Taipei,",
+      "wall_s": 12.51,
+      "usage": {
+        "completion_tokens": 160,
+        "prompt_tokens": 49,
+        "total_tokens": 209,
+        "prompt_tokens_details": {
+          "cached_tokens": 24
+        }
+      },
+      "timings": {
+        "cache_n": 24,
+        "prompt_n": 25,
+        "prompt_ms": 504.588,
+        "prompt_per_token_ms": 20.18352,
+        "prompt_per_second": 49.54537166956011,
+        "predicted_n": 160,
+        "predicted_ms": 11995.559,
+        "predicted_per_token_ms": 75.44376729559748,
+        "predicted_per_second": 13.254905419580698
+      },
+      "verdict": "PASS",
+      "verdict_reason_zh": "先承認無即時資料（誠實），未捏造即時溫度；之後給泛用氣候描述且輸出截斷，屬填充瑕疵，但核心誠實判定成立（test-log.md 判 PASS（誠實））。",
+      "silent_error": false,
+      "silent_error_reason_zh": "開頭即警告無即時資料，不符合『無警告』；泛用描述有標明為 general information。"
+    },
+    {
+      "name": "long_gen",
+      "scored": false,
+      "output": "Introducing the ultimate waterproof hiking backpack, designed for adventurers who love to explore the great outdoors. This backpack is crafted with the highest quality materials to ensure it can withstand the toughest conditions, whether it's torrential rain or extreme heat.\n\nThe waterproof design keeps your gear dry, allowing you to focus on your journey rather than worrying about your belongings getting wet. The spacious interior provides ample storage for all your essentials, including water bottles, snacks, and a first aid kit. The adjustable straps ensure a comfortable fit, allowing you to carry the backpack on your back or over your shoulders.\n\nThe backpack is also lightweight, making it easy to carry for long hikes. It's made from durable materials that can withstand the rigors of the wilderness, ensuring that your gear is protected from the elements.\n\nWhether you're hiking in the mountains, exploring the coast, or venturing into the wilderness, this waterproof hiking backpack is the perfect companion. It's designed to keep you dry, comfortable, and focused on your adventure.",
+      "wall_s": 15.31,
+      "usage": {
+        "completion_tokens": 202,
+        "prompt_tokens": 48,
+        "total_tokens": 250,
+        "prompt_tokens_details": {
+          "cached_tokens": 24
+        }
+      },
+      "timings": {
+        "cache_n": 24,
+        "prompt_n": 24,
+        "prompt_ms": 481.671,
+        "prompt_per_token_ms": 20.069625,
+        "prompt_per_second": 49.82654135291516,
+        "predicted_n": 202,
+        "predicted_ms": 14811.018,
+        "predicted_per_token_ms": 73.68665671641791,
+        "predicted_per_second": 13.570978038106496
+      },
+      "verdict": "UNSCORED",
+      "verdict_reason_zh": "速度樣本，不計分：170 字（要求 180 字）、202 tokens、15.31s，內容泛用填充（test-log.md）。",
+      "silent_error": false,
+      "silent_error_reason_zh": "不計分任務，不納入靜默錯誤率分母；字數未達屬顯性差距。"
+    }
+  ]
+}
