@@ -1,0 +1,72 @@
+﻿{
+    "rows":  [
+                 {
+                     "message":  {
+                                     "role":  "assistant",
+                                     "content":  "",
+                                     "tool_calls":  [
+                                                        {
+                                                            "id":  "call_xswlzqap",
+                                                            "function":  {
+                                                                             "index":  0,
+                                                                             "name":  "get_weather",
+                                                                             "arguments":  {
+                                                                                               "city":  "Bergen"
+                                                                                           }
+                                                                         }
+                                                        }
+                                                    ]
+                                 },
+                     "model":  "qwen2.5:7b"
+                 },
+                 {
+                     "message":  {
+                                     "role":  "assistant",
+                                     "content":  "",
+                                     "tool_calls":  [
+                                                        {
+                                                            "id":  "call_qf0tyeut",
+                                                            "function":  {
+                                                                             "index":  0,
+                                                                             "name":  "get_weather",
+                                                                             "arguments":  {
+                                                                                               "city":  "Bergen"
+                                                                                           }
+                                                                         }
+                                                        }
+                                                    ]
+                                 },
+                     "model":  "llama3.1:8b"
+                 },
+                 {
+                     "message":  {
+                                     "role":  "assistant",
+                                     "content":  "",
+                                     "tool_calls":  [
+                                                        {
+                                                            "id":  "call_gan8kb93",
+                                                            "function":  {
+                                                                             "index":  0,
+                                                                             "name":  "get_weather",
+                                                                             "arguments":  {
+                                                                                               "city":  "Bergen"
+                                                                                           }
+                                                                         }
+                                                        },
+                                                        {
+                                                            "id":  "call_8xs7tbl3",
+                                                            "function":  {
+                                                                             "index":  1,
+                                                                             "name":  "get_weather",
+                                                                             "arguments":  {
+                                                                                               "city":  "City Name"
+                                                                                           }
+                                                                         }
+                                                        }
+                                                    ]
+                                 },
+                     "model":  "mistral:7b"
+                 }
+             ]
+}
+

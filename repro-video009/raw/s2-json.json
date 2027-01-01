@@ -1,0 +1,39 @@
+﻿[
+    {
+        "eval_count":  18,
+        "prompt_eval_count":  51,
+        "model":  "qwen2.5:7b",
+        "response":  "```json\n{\"owner\":\"Marco\",\"priority\":\"high\",\"due\":\"Friday\"}\n```"
+    },
+    {
+        "eval_count":  14,
+        "prompt_eval_count":  32,
+        "model":  "llama3.1:8b",
+        "response":  "{\"owner\":\"Marco\",\"priority\":\"high\",\"due\":\"Friday\"}"
+    },
+    {
+        "eval_count":  19,
+        "prompt_eval_count":  32,
+        "model":  "gemma3:12b",
+        "response":  "```json\n{\"owner\":\"Marco\",\"priority\":\"high\",\"due\":\"Friday\"}\n```"
+    },
+    {
+        "eval_count":  18,
+        "prompt_eval_count":  32,
+        "model":  "phi4:14b",
+        "response":  "```json\n{\"owner\":\"Marco\",\"priority\":\"high\",\"due\":\"Friday\"}\n```"
+    },
+    {
+        "eval_count":  16,
+        "prompt_eval_count":  29,
+        "model":  "mistral:7b",
+        "response":  " {\"owner\":\"Marco\",\"priority\":\"high\",\"due\":\"Friday\"}"
+    },
+    {
+        "eval_count":  14,
+        "prompt_eval_count":  51,
+        "model":  "qwen2.5:14b",
+        "response":  "{\"owner\":\"Marco\",\"priority\":\"high\",\"due\":\"Friday\"}"
+    }
+]
+

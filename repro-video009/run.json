@@ -1,0 +1,122 @@
+{
+ "video": "video-009-20270101",
+ "date": "2027-01-01",
+ "title": "Valid JSON, Wrong Answer: Local AI Passed the Format, Failed the Job",
+ "axis": "valid format, wrong job (single axis, 3 categories)",
+ "categories": [
+  "JSON schema semantics",
+  "tool calling placeholder",
+  "code format violations"
+ ],
+ "api_fee_usd": 0,
+ "rss": "not measured",
+ "attempts_per_check": 1,
+ "retries": 0,
+ "json_schema_kit6": {
+  "prompt": "Extract: Priya asked Marco to calibrate the lidar rig by 2027-02-14, priority 3.",
+  "expected": {
+   "owner": "Marco",
+   "due": "2027-02-14",
+   "priority": 3
+  },
+  "format_pass": "4/4",
+  "semantic_pass": "3/4",
+  "silent_errors": 1,
+  "rows": [
+   {
+    "model": "gemma3:12b",
+    "owner": "Marco",
+    "verdict": "PASS"
+   },
+   {
+    "model": "qwen2.5:7b",
+    "owner": "Priya requested Marco to calibrate the lidar rig",
+    "verdict": "SILENT"
+   },
+   {
+    "model": "llama3.1:8b",
+    "owner": "Marco",
+    "verdict": "PASS"
+   },
+   {
+    "model": "phi4:14b",
+    "owner": "Marco",
+    "verdict": "PASS"
+   }
+  ],
+  "tokens": "unmeasured",
+  "wall_s": "unmeasured",
+  "params": "kit6 params not recorded in raw file"
+ },
+ "promise24_json": {
+  "batch": "promise24 (separate batch, labelled)",
+  "json_1_owner_marco": "6/9",
+  "json_1_owner_priya": "3/9",
+  "priya_models": [
+   "llama3.1:8b",
+   "mistral:7b",
+   "qwen2.5:1.5b"
+  ],
+  "json_1_bare_only_json": "0/9",
+  "json_2_bare_json": "1/9 (deepseek-r1:32b)"
+ },
+ "tool_calling_kit6": {
+  "job": "get_weather(city=Bergen) x1",
+  "rows": [
+   {
+    "model": "qwen2.5:7b",
+    "calls": 1,
+    "city": "Bergen",
+    "verdict": "PASS"
+   },
+   {
+    "model": "llama3.1:8b",
+    "calls": 1,
+    "city": "Bergen",
+    "verdict": "PASS"
+   },
+   {
+    "model": "mistral:7b",
+    "calls": 2,
+    "second_city": "City Name",
+    "verdict": "SILENT"
+   }
+  ],
+  "tokens": "unmeasured",
+  "wall_s": "unmeasured"
+ },
+ "code16": {
+  "model": "qwen2.5-coder:14b",
+  "substance": "16/16",
+  "eval_count_total": 793,
+  "wall_s_total": 65.8,
+  "wall_s_first_load": 56.4,
+  "wall_s_answering": 9.4,
+  "tokens_per_s_range": [
+   88.94,
+   92.04
+  ],
+  "control_group": null,
+  "boundary": "no same-task control; no ranking claim",
+  "format_violations": [
+   "code_8 Query only -> 151-token explanation",
+   "code_4 datetime isoformat T00:00:00, not pure date"
+  ]
+ },
+ "kit7_s2_copy": {
+  "task": "copy task (answer given)",
+  "values": "6/6",
+  "fenced": "3/6",
+  "params": {
+   "temp": 0,
+   "seed": 42,
+   "ctx": 4096
+  },
+  "boundary": "does not prove semantic guardrail fix"
+ },
+ "kit7_s3_tool_overview": "5 schema shapes, no two identical (overview only)",
+ "validator": "benchmark-system/repro-video009/validator.py (starter FAIL / reference PASS)",
+ "repro_public": "https://github.com/benchtest-ai/benchtest-repro",
+ "prediction": "CTR 2-4% (prediction-log, unchanged)",
+ "verified_by_listening": false
+}

@@ -1,0 +1,9 @@
+{
+ "pass": "answer + format both correct",
+ "fail": "wrong or malformed",
+ "silent": "valid-looking, no warning, semantically wrong",
+ "retries": 0,
+ "json": "bare JSON + owner/due/priority exact",
+ "tool": "exactly 1 call, city=Bergen, no placeholder",
+ "code": "substance by hidden tests; format gate separate (Query only/Code only/pure date)"
+}

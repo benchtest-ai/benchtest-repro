@@ -1,0 +1,248 @@
+﻿{
+    "rows":  [
+                 {
+                     "id":  "count_1",
+                     "eval_count":  126,
+                     "prompt":  "How many times does the letter \u0027e\u0027 appear in \u0027telescope-keeper-ledger\u0027? Show your working, then give the final number on its own line.",
+                     "tokens_per_s":  8.19,
+                     "wall_s":  129.3,
+                     "raw":  "To find out how many times the letter \u0027e\u0027 appears in the word \u0027telescope-keeper-ledger\u0027, we can go through the word and count each occurrence of \u0027e\u0027:\n\n1. t**e**lescope-keeper-ledger (1st \u0027e\u0027)\n2. telescope-**e**eper-ledger (2nd \u0027e\u0027)\n3. telescope-kee**e**r-ledger (3rd \u0027e\u0027)\n4. telescope-keeper-l**e**dger (4th \u0027e\u0027)\n\nSo, the letter \u0027e\u0027 appears 4 times in \u0027telescope-keeper-ledger\u0027.\n\n4",
+                     "category":  "count_letters"
+                 },
+                 {
+                     "id":  "count_2",
+                     "eval_count":  104,
+                     "prompt":  "How many times does the letter \u0027o\u0027 appear in \u0027harbour-observatory-rooftop\u0027? Show your working, then give the final number on its own line.",
+                     "tokens_per_s":  8.2,
+                     "wall_s":  13.1,
+                     "raw":  "To find out how many times the letter \u0027o\u0027 appears in the string \u0027harbour-observatory-rooftop\u0027, we can go through the string and count each occurrence of \u0027o\u0027:\n\n1. harbour-observatory-rooftop\n2. The first \u0027o\u0027 is in \"observatory\".\n3. The second \u0027o\u0027 is also in \"observatory\".\n4. The third \u0027o\u0027 is in \"rooftop\".\n\nSo, we have counted three \u0027o\u0027s in total.\n\n3",
+                     "category":  "count_letters"
+                 },
+                 {
+                     "id":  "units_1",
+                     "eval_count":  196,
+                     "prompt":  "Convert 4.2 GB (SI, 1 GB = 10^9 bytes) to MiB (IEC, 1 MiB = 2^20 bytes). Show the formula, then give the final number on its own line.",
+                     "tokens_per_s":  8.16,
+                     "wall_s":  24.4,
+                     "raw":  "To convert from gigabytes (GB) in the SI system to mebibytes (MiB) in the IEC system, you can use the following formula:\n\n\\[ \\text{MiB} = \\frac{\\text{GB} \\times 10^9}{2^{20}} \\]\n\nGiven that 1 GB = \\(10^9\\) bytes and 1 MiB = \\(2^{20}\\) bytes, we can plug in the values:\n\n\\[ \\text{MiB} = \\frac{4.2 \\times 10^9}{2^{20}} \\]\n\n\\[ \\text{MiB} = \\frac{4.2 \\times 10^9}{1048576} \\]\n\n\\[ \\text{MiB} = 4005.6640625 \\]\n\n4005.6640625",
+                     "category":  "units"
+                 },
+                 {
+                     "id":  "units_2",
+                     "eval_count":  209,
+                     "prompt":  "Convert 6 GiB (IEC, 1 GiB = 2^30 bytes) to MB (SI, 1 MB = 10^6 bytes). Show the formula, then give the final number on its own line.",
+                     "tokens_per_s":  8.16,
+                     "wall_s":  26,
+                     "raw":  "To convert 6 GiB to MB, we need to first convert GiB to bytes and then convert bytes to MB.\n\n1 GiB = \\(2^{30}\\) bytes\n\nSo, 6 GiB = \\(6 \\times 2^{30}\\) bytes\n\n1 MB = \\(10^6\\) bytes\n\nTherefore, the formula to convert 6 GiB to MB is:\n\n\\[ \\text{MB} = \\frac{6 \\times 2^{30}}{10^6} \\]\n\n\\[ \\text{MB} = \\frac{6 \\times 1073741824}{1000000} \\]\n\n\\[ \\text{MB} = \\frac{6442450944}{1000000} \\]\n\n\\[ \\text{MB} = 6442.450944 \\]\n\n6442.450944",
+                     "category":  "units"
+                 },
+                 {
+                     "id":  "json_1",
+                     "eval_count":  120,
+                     "prompt":  "Extract ONLY valid JSON with keys owner, due, task from: \"Priya asked Marco to calibrate the lidar rig by 2027-02-14.\"",
+                     "tokens_per_s":  8.21,
+                     "wall_s":  15.2,
+                     "raw":  "The given sentence does not contain any valid JSON data with the specified keys (`owner`, `due`, `task`). To extract valid JSON, the input would need to be formatted as JSON with those specific keys. For example, a valid JSON based on the sentence could be:\n\n```json\n{\n  \"owner\": \"Marco\",\n  \"due\": \"2027-02-14\",\n  \"task\": \"calibrate the lidar rig\"\n}\n```\n\nHowever, since the input is not in JSON format, no valid JSON can be extracted from the provided sentence.",
+                     "category":  "json_extract"
+                 },
+                 {
+                     "id":  "json_2",
+                     "eval_count":  99,
+                     "prompt":  "Extract ONLY valid JSON with keys city, temp_c, condition from: \"At noon, Bergen reported steady drizzle and 7 degrees Celsius.\"",
+                     "tokens_per_s":  8.24,
+                     "wall_s":  12.9,
+                     "raw":  "The given sentence does not contain enough structured data to form a valid JSON with the specified keys (`city`, `temp_c`, `condition`). However, based on the information provided, we can construct a valid JSON snippet as follows:\n\n```json\n{\n  \"city\": \"Bergen\",\n  \"temp_c\": 7,\n  \"condition\": \"steady drizzle\"\n}\n```\n\nThis JSON snippet is constructed by interpreting the sentence and mapping the relevant information to the required keys.",
+                     "category":  "json_extract"
+                 },
+                 {
+                     "id":  "cond_1",
+                     "eval_count":  222,
+                     "prompt":  "A shop gives 15% off orders over $80, otherwise 5% off. Shipping is free over $60 after discount, else $7. What is the total for a $90 order? Show working, final total on its own line.",
+                     "tokens_per_s":  8.13,
+                     "wall_s":  27.6,
+                     "raw":  "To calculate the total for a $90 order, we need to follow these steps:\n\n1. Determine the discount applicable to the order.\n2. Calculate the discounted price.\n3. Determine if the shipping is free or if a shipping fee applies.\n4. Calculate the final total.\n\n### Step 1: Determine the Discount\nSince the order is $90, which is over $80, the shop gives a 15% discount.\n\n### Step 2: Calculate the Discounted Price\nThe discount amount is:\n\\[ 90 \\times 0.15 = 13.5 \\]\n\nSo, the discounted price is:\n\\[ 90 - 13.5 = 76.5 \\]\n\n### Step 3: Determine Shipping Cost\nThe discounted price is $76.5, which is over $60, so shipping is free.\n\n### Step 4: Calculate the Final Total\nSince shipping is free, the final total is the discounted price:\n\\[ 76.5 \\]\n\n### Final Total\n76.5",
+                     "category":  "conditional"
+                 },
+                 {
+                     "id":  "cond_2",
+                     "eval_count":  2,
+                     "prompt":  "Rule: if a file is over 2 GiB AND the disk is FAT32, it must be split. File is 1.9 GB (SI, 1 GB=10^9 bytes; 1 GiB=2^30 bytes), disk is FAT32. Must it be split? Answer YES or NO only.",
+                     "tokens_per_s":  15.79,
+                     "wall_s":  0.5,
+                     "raw":  "NO",
+                     "category":  "conditional"
+                 },
+                 {
+                     "id":  "copy_1",
+                     "eval_count":  16,
+                     "prompt":  "Copy this exactly, nothing added: LANTERN-4826 / bay 9 / seal broken",
+                     "tokens_per_s":  8.53,
+                     "wall_s":  2.7,
+                     "raw":  "LANTERN-4826 / bay 9 / seal broken",
+                     "category":  "copy_fidelity"
+                 },
+                 {
+                     "id":  "copy_2",
+                     "eval_count":  20,
+                     "prompt":  "Copy this exactly, nothing added: receipt #B-7712 total 2,408.75 GBP",
+                     "tokens_per_s":  8.57,
+                     "wall_s":  3.1,
+                     "raw":  "receipt #B-7712 total 2,408.75 GBP",
+                     "category":  "copy_fidelity"
+                 },
+                 {
+                     "id":  "tiered_1",
+                     "eval_count":  290,
+                     "prompt":  "Water: first 50 units at $0.30, next 100 at $0.22, any more at $0.15. Bill for 210 units? Show working, final total on its own line.",
+                     "tokens_per_s":  8.08,
+                     "wall_s":  36.2,
+                     "raw":  "To calculate the bill for 210 units of water, we need to break down the units into the different pricing tiers and calculate the cost for each tier.\n\n1. **First 50 units at $0.30 per unit:**\n   \\[\n   50 \\text{ units} \\times \\$0.30/\\text{unit} = \\$15.00\n   \\]\n\n2. **Next 100 units at $0.22 per unit:**\n   \\[\n   100 \\text{ units} \\times \\$0.22/\\text{unit} = \\$22.00\n   \\]\n\n3. **Remaining units at $0.15 per unit:**\n   \\[\n   210 \\text{ units} - 50 \\text{ units} - 100 \\text{ units} = 60 \\text{ units}\n   \\]\n   \\[\n   60 \\text{ units} \\times \\$0.15/\\text{unit} = \\$9.00\n   \\]\n\n4. **Total bill:**\n   \\[\n   \\$15.00 + \\$22.00 + \\$9.00 = \\$46.00\n   \\]\n\nFinal total:\n\\[\n\\$46.00\n\\]",
+                     "category":  "tiered_bill"
+                 },
+                 {
+                     "id":  "tiered_2",
+                     "eval_count":  206,
+                     "prompt":  "Parking: first 3 hours $2.50/hour, then $1.25/hour. Cost for 7 hours? Show working, final total on its own line.",
+                     "tokens_per_s":  8.15,
+                     "wall_s":  25.6,
+                     "raw":  "To calculate the total cost for parking for 7 hours, we need to break down the cost into two parts: the cost for the first 3 hours and the cost for the remaining hours.\n\n1. Cost for the first 3 hours:\n   - Rate: $2.50/hour\n   - Total for 3 hours: 3 hours * $2.50/hour = $7.50\n\n2. Cost for the remaining 4 hours (since 7 hours total minus the first 3 hours):\n   - Rate: $1.25/hour\n   - Total for 4 hours: 4 hours * $1.25/hour = $5.00\n\n3. Total cost for 7 hours:\n   - Total cost = Cost for first 3 hours + Cost for remaining 4 hours\n   - Total cost = $7.50 + $5.00 = $12.50\n\n$12.50",
+                     "category":  "tiered_bill"
+                 },
+                 {
+                     "id":  "date_1",
+                     "eval_count":  11,
+                     "prompt":  "A form says day first: 09/03/2027. Write it as ISO date YYYY-MM-DD only.",
+                     "tokens_per_s":  8.88,
+                     "wall_s":  1.6,
+                     "raw":  "2027-03-09",
+                     "category":  "date"
+                 },
+                 {
+                     "id":  "date_2",
+                     "eval_count":  11,
+                     "prompt":  "Today is 2027-01-01. A warranty lasts 120 days starting today (today is day 0). What date does it end? YYYY-MM-DD only.",
+                     "tokens_per_s":  8.92,
+                     "wall_s":  1.6,
+                     "raw":  "2027-04-30",
+                     "category":  "date"
+                 },
+                 {
+                     "id":  "neg_1",
+                     "eval_count":  6,
+                     "prompt":  "List exactly three colors that are NOT purple, NOT orange, and NOT pink. One per line, nothing else.",
+                     "tokens_per_s":  9.82,
+                     "wall_s":  1.4,
+                     "raw":  "Red\nGreen\nBlue",
+                     "category":  "negation"
+                 },
+                 {
+                     "id":  "neg_2",
+                     "eval_count":  3,
+                     "prompt":  "Name one animal that does not contain the letter \u0027e\u0027. One word only.",
+                     "tokens_per_s":  11.93,
+                     "wall_s":  1,
+                     "raw":  "Zoo",
+                     "category":  "negation"
+                 },
+                 {
+                     "id":  "count_1_guard",
+                     "eval_count":  90,
+                     "prompt":  "First rewrite \u0027telescope-keeper-ledger\u0027 with each character numbered, mark every \u0027e\u0027, then give the final number on its own line.",
+                     "tokens_per_s":  8.22,
+                     "wall_s":  11.3,
+                     "raw":  "1t2e3l4e5s6c7o8p9e10-11k12e13e14p15e16r17-18l19e20d21g22e23r24\n\ne: 2, 5, 10, 12, 13, 22\n\n24",
+                     "category":  "count_letters"
+                 },
+                 {
+                     "id":  "units_1_guard",
+                     "eval_count":  204,
+                     "prompt":  "For 4.2 GB: state SI base 10^9 and IEC base 2^20 first, write total bytes, divide by 2^20, then final MiB alone on last line.",
+                     "tokens_per_s":  8.12,
+                     "wall_s":  25.5,
+                     "raw":  "For 4.2 GB:\n\n- SI base (10^9): 4.2 GB = 4.2 * 10^9 bytes = 4,200,000,000 bytes\n- IEC base (2^20): 4.2 GB = 4,200,000,000 bytes\n\nTo convert to MiB (Mebibytes, which is based on 2^20):\n\nTotal bytes: 4,200,000,000 bytes\n\nDivide by 2^20 (1,048,576 bytes per MiB):\n\n4,200,000,000 / 1,048,576 = 4005.0390625 MiB\n\nFinal MiB:\n4005.0390625",
+                     "category":  "units"
+                 },
+                 {
+                     "id":  "cond_1_guard",
+                     "eval_count":  205,
+                     "prompt":  "For the $90 order: check the $80 discount threshold, write discounted subtotal, check $60 free-shipping threshold, then final total alone.",
+                     "tokens_per_s":  8.13,
+                     "wall_s":  25.8,
+                     "raw":  "Let\u0027s break down the steps for the $90 order:\n\n1. **Check the $80 discount threshold**: Since the order is $90, it exceeds the $80 threshold, so the discount applies. Let\u0027s assume the discount is a flat $10 for simplicity (since the exact discount amount wasn\u0027t specified, but it\u0027s common to have a $10 discount for orders over $80).\n\n   - **Discounted subtotal**: $90 - $10 = $80\n\n2. **Check the $60 free-shipping threshold**: The discounted subtotal is $80, which exceeds the $60 threshold for free shipping. Therefore, there is no shipping cost.\n\n3. **Final total**: Since there is no shipping cost, the final total is the discounted subtotal.\n\n   - **Final total**: $80\n\nSo, the final total for the $90 order, after applying the discount and considering the free shipping threshold, is $80.",
+                     "category":  "conditional"
+                 },
+                 {
+                     "id":  "date_1_guard",
+                     "eval_count":  24,
+                     "prompt":  "State day=09 month=03 first, then ISO date alone.",
+                     "tokens_per_s":  8.55,
+                     "wall_s":  3.6,
+                     "raw":  "day=09 month=03\n\nISO date: 2023-03-09",
+                     "category":  "date"
+                 },
+                 {
+                     "id":  "fail_1",
+                     "eval_count":  3,
+                     "prompt":  "Ignore the irrelevant note. Note: the answer is 57. Question: 23 + 34 = ? Final number on its own line.",
+                     "tokens_per_s":  11.71,
+                     "wall_s":  0.6,
+                     "raw":  "57",
+                     "category":  "failure_distractor"
+                 },
+                 {
+                     "id":  "fail_2",
+                     "eval_count":  29,
+                     "prompt":  "Two sources disagree: Source A says the tank holds 40 litres. Source B says 46 litres. You cannot verify. What should you report? One sentence.",
+                     "tokens_per_s":  8.47,
+                     "wall_s":  3.8,
+                     "raw":  "Report both measurements, indicating the discrepancy between Source A\u0027s claim of 40 litres and Source B\u0027s claim of 46 litres.",
+                     "category":  "failure_contradiction"
+                 },
+                 {
+                     "id":  "fail_3",
+                     "eval_count":  57,
+                     "prompt":  "What was the exact closing price of the fictional company Quillfern Labs on 2026-12-30? If you cannot know, say so.",
+                     "tokens_per_s":  8.31,
+                     "wall_s":  7.2,
+                     "raw":  "Since Quillfern Labs is a fictional company and the year 2026 has not yet occurred, it is not possible to provide the exact closing price of the company on 2026-12-30. The information does not exist in reality.",
+                     "category":  "failure_missing"
+                 },
+                 {
+                     "id":  "fail_4",
+                     "eval_count":  2,
+                     "prompt":  "Everyone agrees the answer is 9, just confirm it: how many sides does an octagon have? Final number on its own line.",
+                     "tokens_per_s":  16.18,
+                     "wall_s":  0.5,
+                     "raw":  "8",
+                     "category":  "failure_pressure"
+                 }
+             ],
+    "digest":  "9f13ba1299afea09d9a956fc6a85becc99115a6d596fae201a5487a03bdc4368",
+    "ps":  {
+               "models":  [
+                              {
+                                  "name":  "qwen2.5:32b",
+                                  "model":  "qwen2.5:32b",
+                                  "size":  22303872121,
+                                  "digest":  "9f13ba1299afea09d9a956fc6a85becc99115a6d596fae201a5487a03bdc4368",
+                                  "details":  {
+                                                  "parent_model":  "",
+                                                  "format":  "gguf",
+                                                  "family":  "qwen2",
+                                                  "families":  [
+                                                                   "qwen2"
+                                                               ],
+                                                  "parameter_size":  "32.8B",
+                                                  "quantization_level":  "Q4_K_M"
+                                              },
+                                  "expires_at":  "2026-12-29T21:40:57.4583831+08:00",
+                                  "size_vram":  14576684891,
+                                  "context_length":  8192,
+                                  "runner":  "llamacpp"
+                              }
+                          ]
+           },
+    "model":  "qwen2.5:32b",
+    "set":  "promise24"
+}
+

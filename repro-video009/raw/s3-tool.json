@@ -1,0 +1,33 @@
+﻿[
+    {
+        "eval_count":  35,
+        "prompt_eval_count":  45,
+        "model":  "qwen2.5:7b",
+        "response":  "{\n  \"function_call\": {\n    \"name\": \"get_weather\",\n    \"arguments\": {\n      \"city\": \"Bergen\"\n    }\n  }\n}"
+    },
+    {
+        "eval_count":  11,
+        "prompt_eval_count":  26,
+        "model":  "llama3.1:8b",
+        "response":  "`get_weather(city=\"Bergen\")`"
+    },
+    {
+        "eval_count":  61,
+        "prompt_eval_count":  24,
+        "model":  "mistral:7b",
+        "response":  " Here is the JSON representation of the function call for getting the weather in Bergen:\n\n```json\n{\n  \"function_name\": \"get_weather\",\n  \"arguments\": {\n    \"city\": \"Bergen\"\n  }\n}\n```"
+    },
+    {
+        "eval_count":  40,
+        "prompt_eval_count":  26,
+        "model":  "phi4:14b",
+        "response":  "```json\n{\n  \"functionCall\": {\n    \"functionName\": \"get_weather\",\n    \"parameters\": {\n      \"city\": \"Bergen\"\n    }\n  }\n}\n```"
+    },
+    {
+        "eval_count":  31,
+        "prompt_eval_count":  27,
+        "model":  "gemma3:12b",
+        "response":  "```json\n{\"function_call\": {\"name\": \"get_weather\", \"arguments\": [{\"city\": \"Bergen\"}]}}\n```"
+    }
+]
+
